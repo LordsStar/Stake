@@ -5017,8 +5017,8 @@
         "games": 53
       },
       "guiomar maristany zuleta de reales": {
-        "elo": 1604.9087247833345,
-        "games": 37
+        "elo": 1591.9810654910284,
+        "games": 38
       },
       "kaja juvan": {
         "elo": 1490.5507909217831,
@@ -5061,8 +5061,8 @@
         "games": 31
       },
       "veronika erjavec": {
-        "elo": 1500.1260354742092,
-        "games": 36
+        "elo": 1513.0536947665153,
+        "games": 37
       },
       "ipek oz": {
         "elo": 1485.9124307862166,
@@ -9523,8 +9523,8 @@
     },
     "dota-2:all": {
       "team liquid": {
-        "elo": 1616.2606825323958,
-        "games": 67
+        "elo": 1630.8201588084946,
+        "games": 70
       },
       "team spirit": {
         "elo": 1667.6888392787753,
@@ -9563,8 +9563,8 @@
         "games": 8
       },
       "team yandex": {
-        "elo": 1693.965429187875,
-        "games": 89
+        "elo": 1679.0087652646419,
+        "games": 95
       },
       "aurora gaming": {
         "elo": 1566.0163614086937,
@@ -10067,8 +10067,8 @@
         "games": 44
       },
       "1win": {
-        "elo": 1554.396685754567,
-        "games": 59
+        "elo": 1554.7938734017014,
+        "games": 62
       },
       "hokori": {
         "elo": 1482.8403130126771,
@@ -32926,12 +32926,6 @@
     "tennis:wta": [
       {
         "kind": "binary",
-        "p": 0.5657399839650846,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183718"
-      },
-      {
-        "kind": "binary",
         "p": 0.44155054015661543,
         "y": 0.0,
         "match_id": "espn:tennis:wta:183844"
@@ -38923,6 +38917,12 @@
         "p": 0.40493402724662875,
         "y": 1.0,
         "match_id": "espn:tennis:wta:186842"
+      },
+      {
+        "kind": "binary",
+        "p": 0.35361703538469624,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:186843"
       }
     ],
     "tennis:atp": [
@@ -45934,42 +45934,6 @@
     "dota-2:all": [
       {
         "kind": "binary",
-        "p": 0.5784212952373333,
-        "y": 0.0,
-        "match_id": "opendota:9006723487"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5456499153679326,
-        "y": 0.0,
-        "match_id": "opendota:9006901973"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5243786853321009,
-        "y": 1.0,
-        "match_id": "opendota:9007028187"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4484072902223487,
-        "y": 1.0,
-        "match_id": "opendota:9007118998"
-      },
-      {
-        "kind": "binary",
-        "p": 0.479985933259865,
-        "y": 0.0,
-        "match_id": "opendota:9007208887"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5043005466589754,
-        "y": 1.0,
-        "match_id": "opendota:9007784381"
-      },
-      {
-        "kind": "binary",
         "p": 0.5428651954896706,
         "y": 1.0,
         "match_id": "opendota:9007918871"
@@ -51931,6 +51895,42 @@
         "p": 0.32958685162652174,
         "y": 1.0,
         "match_id": "opendota:9109229252"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3092939384405108,
+        "y": 1.0,
+        "match_id": "opendota:9110288553"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6557431918071405,
+        "y": 1.0,
+        "match_id": "opendota:9110425693"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6734101289900878,
+        "y": 1.0,
+        "match_id": "opendota:9110595705"
+      },
+      {
+        "kind": "binary",
+        "p": 0.609454087599205,
+        "y": 0.0,
+        "match_id": "opendota:9110755125"
+      },
+      {
+        "kind": "binary",
+        "p": 0.42441233046069626,
+        "y": 1.0,
+        "match_id": "opendota:9110886933"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5429320566664364,
+        "y": 1.0,
+        "match_id": "opendota:9111004946"
       }
     ],
     "cricket:all": [
@@ -71341,7 +71341,8 @@
       "espn:tennis:wta:186830",
       "espn:tennis:wta:186831",
       "espn:tennis:wta:186841",
-      "espn:tennis:wta:186842"
+      "espn:tennis:wta:186842",
+      "espn:tennis:wta:186843"
     ],
     "cricket:test": [
       "cricsheet:1538631",
@@ -74008,7 +74009,13 @@
       "opendota:9108943260",
       "opendota:9109105100",
       "opendota:9109163349",
-      "opendota:9109229252"
+      "opendota:9109229252",
+      "opendota:9110288553",
+      "opendota:9110425693",
+      "opendota:9110595705",
+      "opendota:9110755125",
+      "opendota:9110886933",
+      "opendota:9111004946"
     ]
   },
   "draw_stats": {
@@ -74033,7 +74040,7 @@
       "draws": 0
     },
     "tennis:wta": {
-      "total": 6700,
+      "total": 6701,
       "draws": 0
     },
     "cricket:test": {
@@ -74053,7 +74060,7 @@
       "draws": 0
     },
     "dota-2:all": {
-      "total": 1714,
+      "total": 1720,
       "draws": 0
     }
   },
@@ -74090,7 +74097,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "9d89d3b98a9c29df6eec7bdabcee66e5a696b4b822523683b6eb2a246003134d",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.1324859976172289,
       "last_brier": 0.21668330994515678,
@@ -74103,7 +74110,7 @@
       "pass_streak": 0,
       "fail_streak": 2,
       "last_evidence_fingerprint": "aa012b2d6ab0dccbfeabfb67fd2c3976ef781c48982b1b7b370c867200923f9c",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": -0.006337156712729941,
       "last_brier": 0.2499741497274422,
@@ -74141,11 +74148,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "52ced8e7e9cee7d45b26cbfe48539ab37d9b3ea4cc3b6a4476ef33a5a1a91765",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "3371390eebdbd0e83dd32d826fe0d1a70d669b4fe90a68ef1ed0a830d0bc9655",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.07529015438914155,
-      "last_brier": 0.23080757746447084,
+      "last_skill": 0.07273823903486909,
+      "last_brier": 0.23144453553689723,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -74192,12 +74199,12 @@
       "policy_version": 2,
       "active": true,
       "pass_streak": 0,
-      "fail_streak": 1,
-      "last_evidence_fingerprint": "5ee0f29f3fd478fc820cc8a3091f9cfd7be877519e85731ec55dda6f6ae2ad6a",
-      "evidence_changed": false,
+      "fail_streak": 2,
+      "last_evidence_fingerprint": "ccabca219e2ada5469154e74c449ed87e2d67fb657c14d927cd4481b7a4c8139",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.008418056461620194,
-      "last_brier": 0.24727574716988365,
+      "last_skill": 0.00263402502381771,
+      "last_brier": 0.24931655959467125,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     }
