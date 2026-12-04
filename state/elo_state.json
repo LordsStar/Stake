@@ -3969,8 +3969,8 @@
         "games": 48
       },
       "darja semenistaja": {
-        "elo": 1481.1651706286596,
-        "games": 43
+        "elo": 1491.5744943771829,
+        "games": 44
       },
       "whitney osuigwe": {
         "elo": 1473.9014342367482,
@@ -4437,8 +4437,8 @@
         "games": 36
       },
       "zhang shuai": {
-        "elo": 1475.245705904404,
-        "games": 38
+        "elo": 1485.8048407306023,
+        "games": 39
       },
       "marie bouzkova": {
         "elo": 1594.518419452142,
@@ -4453,8 +4453,8 @@
         "games": 48
       },
       "sonay kartal": {
-        "elo": 1599.6050015301018,
-        "games": 14
+        "elo": 1589.6530226216594,
+        "games": 15
       },
       "laura siegemund": {
         "elo": 1479.054112076197,
@@ -4889,8 +4889,8 @@
         "games": 48
       },
       "julia riera": {
-        "elo": 1559.6134155508928,
-        "games": 35
+        "elo": 1548.1340488744222,
+        "games": 36
       },
       "katarina zavatska": {
         "elo": 1508.872201204036,
@@ -4941,8 +4941,8 @@
         "games": 2
       },
       "elena pridankina": {
-        "elo": 1540.5451960687137,
-        "games": 43
+        "elo": 1530.1004984274796,
+        "games": 44
       },
       "arthur fils": {
         "elo": 1616.2609807126164,
@@ -5065,8 +5065,8 @@
         "games": 37
       },
       "ipek oz": {
-        "elo": 1507.8349946976543,
-        "games": 12
+        "elo": 1519.314361374125,
+        "games": 13
       },
       "bu yunchaokete": {
         "elo": 1506.7675341057038,
@@ -5333,8 +5333,8 @@
         "games": 3
       },
       "laura pigossi": {
-        "elo": 1450.6800284519966,
-        "games": 21
+        "elo": 1462.8456271672217,
+        "games": 22
       },
       "carolyn ansari": {
         "elo": 1453.5903925485736,
@@ -5445,8 +5445,8 @@
         "games": 1
       },
       "mina hodzic": {
-        "elo": 1494.6923218318816,
-        "games": 17
+        "elo": 1484.1331870056833,
+        "games": 18
       },
       "cristina diaz adrover": {
         "elo": 1498.6621609903666,
@@ -5981,8 +5981,8 @@
         "games": 10
       },
       "clara burel": {
-        "elo": 1601.2734379613082,
-        "games": 26
+        "elo": 1611.2254168697507,
+        "games": 27
       },
       "dalila spiteri": {
         "elo": 1470.7582735976994,
@@ -6001,8 +6001,8 @@
         "games": 28
       },
       "anastasia zolotareva": {
-        "elo": 1472.6005295061316,
-        "games": 9
+        "elo": 1484.6834948345722,
+        "games": 10
       },
       "guo hanyu": {
         "elo": 1488.5924930616586,
@@ -6025,8 +6025,8 @@
         "games": 12
       },
       "diletta cherubini": {
-        "elo": 1495.3944846849176,
-        "games": 13
+        "elo": 1484.9851609363943,
+        "games": 14
       },
       "alice tubello": {
         "elo": 1546.9243727598318,
@@ -6089,8 +6089,8 @@
         "games": 4
       },
       "aliona falei": {
-        "elo": 1525.0846207477318,
-        "games": 20
+        "elo": 1535.529318388966,
+        "games": 21
       },
       "stan wawrinka": {
         "elo": 1481.393099511625,
@@ -7057,8 +7057,8 @@
         "games": 1
       },
       "valeriya strakhova": {
-        "elo": 1546.0449224742129,
-        "games": 13
+        "elo": 1533.9619571457722,
+        "games": 14
       },
       "martha matoula": {
         "elo": 1482.2580438755506,
@@ -7929,8 +7929,8 @@
         "games": 5
       },
       "marie vogt": {
-        "elo": 1527.131098192703,
-        "games": 7
+        "elo": 1514.9654994774778,
+        "games": 8
       },
       "ashmitha easwaramurthi": {
         "elo": 1480.28774368332,
@@ -33046,48 +33046,6 @@
     "tennis:wta": [
       {
         "kind": "binary",
-        "p": 0.4694125831782524,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183808"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5455480880687186,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183676"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4633968120207552,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183677"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5130282647896213,
-        "y": 0.0,
-        "match_id": "espn:tennis:wta:183679"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5586328184606885,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183678"
-      },
-      {
-        "kind": "binary",
-        "p": 0.44259595541237745,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183727"
-      },
-      {
-        "kind": "binary",
-        "p": 0.448815121444657,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:183770"
-      },
-      {
-        "kind": "binary",
         "p": 0.47416244243779815,
         "y": 0.0,
         "match_id": "espn:tennis:wta:183726"
@@ -39043,6 +39001,48 @@
         "p": 0.45568203482074,
         "y": 0.0,
         "match_id": "espn:tennis:wta:186857"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5279567413099123,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:186877"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4777651179382893,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:186878"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6041482664220295,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:186901"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5204661874261665,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:186915"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3917200642387436,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:186917"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5739683338235249,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:186916"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4975989454221235,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:186880"
       }
     ],
     "tennis:atp": [
@@ -71812,7 +71812,14 @@
       "espn:tennis:wta:186913",
       "espn:tennis:wta:186914",
       "espn:tennis:wta:186863",
-      "espn:tennis:wta:186857"
+      "espn:tennis:wta:186857",
+      "espn:tennis:wta:186877",
+      "espn:tennis:wta:186878",
+      "espn:tennis:wta:186901",
+      "espn:tennis:wta:186915",
+      "espn:tennis:wta:186917",
+      "espn:tennis:wta:186916",
+      "espn:tennis:wta:186880"
     ],
     "cricket:test": [
       "cricsheet:1538631",
@@ -74594,7 +74601,7 @@
       "draws": 0
     },
     "tennis:wta": {
-      "total": 6752,
+      "total": 6759,
       "draws": 0
     },
     "cricket:test": {
@@ -74638,7 +74645,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "0cbae73130741236540c87d76fceca49a0542c5d6b31c2093d11077fbb1d3400",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.09581851084935822,
       "last_brier": 0.22369450041586864,
@@ -74651,7 +74658,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "0aecc04ef7f890962c19ada227d81a75fb862ce1795beb725cc85c43d8b067d8",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.09337031301177134,
       "last_brier": 0.22645343006748497,
@@ -74664,7 +74671,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "2533888ba743e0e0a994c6807733791b0ec5235ee7c2cf293c7ad5ce0f015605",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": -0.009799160969238052,
       "last_brier": 0.24939514778037813,
@@ -74702,11 +74709,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "860350fe4b4749a95f01fe86661301bb01eba3fb1030b83793882b51194a7158",
+      "last_evidence_fingerprint": "4c0ad025ffa488b600e710c171669573904dac12f85b79563bf427a140a6bddc",
       "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.0629386240779245,
-      "last_brier": 0.2340545051709366,
+      "last_skill": 0.04908447171492103,
+      "last_brier": 0.23734851585995628,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
