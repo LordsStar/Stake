@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-05T20:43:01.966359+00:00",
+  "generated_at": "2026-12-06T07:51:34.000433+00:00",
   "aliases_created": 0,
-  "unresolved_count": 145,
+  "unresolved_count": 165,
   "unresolved": [
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Alves, Felipe",
-      "best_candidate": "Felipe Meligeni Alves",
-      "best_score": 0.667,
-      "second_score": 0.538
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Crowther, Corban",
-      "best_candidate": "Christopher O'Connell",
-      "best_score": 0.556,
-      "second_score": 0.526
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Lomakin, Grigoriy",
-      "best_candidate": "Tallon Griekspoor",
-      "best_score": 0.545,
-      "second_score": 0.538
-    },
     {
       "namespace": "tennis:atp",
       "stake_name": "Dev, S D Prajwal",
@@ -37,48 +16,6 @@
       "best_candidate": "Harmony Tan",
       "best_score": 0.56,
       "second_score": 0.552
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Hong, Seong Chan",
-      "best_candidate": "SeongChan Hong",
-      "best_score": 0.621,
-      "second_score": 0.538
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Aggarwal, Parth",
-      "best_candidate": "Tamara Korpatsch",
-      "best_score": 0.6,
-      "second_score": 0.5
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Kamput, Veerawit",
-      "best_candidate": "Karim Bennani",
-      "best_score": 0.5,
-      "second_score": 0.483
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Sinha, Nitin Kumar",
-      "best_candidate": "Hannah Klugman",
-      "best_score": 0.581,
-      "second_score": 0.562
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Simundza, Josip",
-      "best_candidate": "Iva Jovic",
-      "best_score": 0.522,
-      "second_score": 0.519
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Pantaratorn, Kunanan",
-      "best_candidate": "Katarzyna Kawa",
-      "best_score": 0.545,
-      "second_score": 0.512
     },
     {
       "namespace": "tennis:atp",
@@ -96,59 +33,59 @@
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Filip Peliwo",
-      "best_candidate": "Filip Misolic",
-      "best_score": 0.64,
-      "second_score": 0.615
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Habib, Ali",
-      "best_candidate": "Hanlei Lu",
-      "best_score": 0.556,
-      "second_score": 0.533
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Tai Sach",
-      "best_candidate": "Vitaliy Sachko",
-      "best_score": 0.727,
-      "second_score": 0.6
-    },
-    {
-      "namespace": "tennis:atp",
-      "stake_name": "Padgham, Eric",
-      "best_candidate": "Manas Dhamne",
+      "stake_name": "Kamput, Veerawit",
+      "best_candidate": "Karim Bennani",
       "best_score": 0.5,
-      "second_score": 0.5
+      "second_score": 0.483
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Zheng, Baoluo",
-      "best_candidate": "Zhang Tianhui",
-      "best_score": 0.56,
-      "second_score": 0.522
+      "stake_name": "Sinha, Nitin Kumar",
+      "best_candidate": "Hannah Klugman",
+      "best_score": 0.581,
+      "second_score": 0.562
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Zhukov, Maxim",
-      "best_candidate": "Zhu Lin",
-      "best_score": 0.526,
+      "stake_name": "Crowther, Corban",
+      "best_candidate": "Christopher O'Connell",
+      "best_score": 0.556,
       "second_score": 0.526
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Srisen, Tri",
-      "best_candidate": "Cristian Garin",
-      "best_score": 0.583,
+      "stake_name": "Lomakin, Grigoriy",
+      "best_candidate": "Tallon Griekspoor",
+      "best_score": 0.545,
       "second_score": 0.538
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Delaney, Jesse",
-      "best_candidate": "McCartney Kessler",
+      "stake_name": "Simundza, Josip",
+      "best_candidate": "Iva Jovic",
+      "best_score": 0.522,
+      "second_score": 0.519
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Pantaratorn, Kunanan",
+      "best_candidate": "Katarzyna Kawa",
+      "best_score": 0.545,
+      "second_score": 0.512
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Hong, Seong Chan",
+      "best_candidate": "SeongChan Hong",
+      "best_score": 0.621,
+      "second_score": 0.538
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Aggarwal, Parth",
+      "best_candidate": "Tamara Korpatsch",
       "best_score": 0.6,
-      "second_score": 0.56
+      "second_score": 0.5
     },
     {
       "namespace": "tennis:atp",
@@ -166,6 +103,83 @@
     },
     {
       "namespace": "tennis:atp",
+      "stake_name": "Zheng, Baoluo",
+      "best_candidate": "Zhang Tianhui",
+      "best_score": 0.56,
+      "second_score": 0.522
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Zhukov, Maxim",
+      "best_candidate": "Zhu Lin",
+      "best_score": 0.526,
+      "second_score": 0.526
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Filip Peliwo",
+      "best_candidate": "Filip Misolic",
+      "best_score": 0.64,
+      "second_score": 0.615
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Habib, Ali",
+      "best_candidate": "Hanlei Lu",
+      "best_score": 0.556,
+      "second_score": 0.533
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Peniston, Ryan",
+      "best_candidate": "Peyton Stearns",
+      "best_score": 0.593,
+      "second_score": 0.571
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Srisen, Tri",
+      "best_candidate": "Cristian Garin",
+      "best_score": 0.583,
+      "second_score": 0.538
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Delaney, Jesse",
+      "best_candidate": "McCartney Kessler",
+      "best_score": 0.6,
+      "second_score": 0.56
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Cerny, Matyas",
+      "best_candidate": "Rinko Matsuda",
+      "best_score": 0.56,
+      "second_score": 0.552
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Fekete, Janos",
+      "best_candidate": "Katie Swan",
+      "best_score": 0.545,
+      "second_score": 0.538
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Krajci, Michal",
+      "best_candidate": "Daniel Michalski",
+      "best_score": 0.621,
+      "second_score": 0.571
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Lazarov, George",
+      "best_candidate": "Leo Borg",
+      "best_score": 0.545,
+      "second_score": 0.529
+    },
+    {
+      "namespace": "tennis:atp",
       "stake_name": "Young, Gavin",
       "best_candidate": "Younes Lalami",
       "best_score": 0.583,
@@ -177,6 +191,55 @@
       "best_candidate": "Max Dahlin",
       "best_score": 0.6,
       "second_score": 0.571
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Barsukov, Nikolai",
+      "best_candidate": "Taro Daniel",
+      "best_score": 0.519,
+      "second_score": 0.5
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Braynin, Aleksandr",
+      "best_candidate": "Avery Alexander",
+      "best_score": 0.625,
+      "second_score": 0.588
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Recek, Dominik",
+      "best_candidate": "Oceane Dodin",
+      "best_score": 0.56,
+      "second_score": 0.56
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Ivanovski, Kalin",
+      "best_candidate": "Tian Jialin",
+      "best_score": 0.615,
+      "second_score": 0.562
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Talan Lopatic, Luka",
+      "best_candidate": "Tamara Korpatsch",
+      "best_score": 0.529,
+      "second_score": 0.529
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Vasa, Iiro",
+      "best_candidate": "Marcos Giron",
+      "best_score": 0.571,
+      "second_score": 0.545
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Gonzalez Fernandez, Mario",
+      "best_candidate": "Alex Hernandez",
+      "best_score": 0.632,
+      "second_score": 0.6
     },
     {
       "namespace": "tennis:wta",
@@ -194,10 +257,101 @@
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Talan Lopatic, Luka",
-      "best_candidate": "Tamara Korpatsch",
-      "best_score": 0.529,
-      "second_score": 0.529
+      "stake_name": "Sperle, John",
+      "best_candidate": "Jesper de Jong",
+      "best_score": 0.72,
+      "second_score": 0.692
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Hrazdil, Jan",
+      "best_candidate": "Shi Han",
+      "best_score": 0.556,
+      "second_score": 0.545
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Moroni, Filippo",
+      "best_candidate": "Marin Cilic",
+      "best_score": 0.56,
+      "second_score": 0.552
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Mchugh, Aidan",
+      "best_candidate": "Kaichi Uchida",
+      "best_score": 0.56,
+      "second_score": 0.526
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Vrbensky, Michael",
+      "best_candidate": "Alex Michelsen",
+      "best_score": 0.533,
+      "second_score": 0.519
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Borisiouk, Martin",
+      "best_candidate": "Andres Martin",
+      "best_score": 0.621,
+      "second_score": 0.6
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Rottoli, Lorenzo",
+      "best_candidate": "Otto Virtanen",
+      "best_score": 0.571,
+      "second_score": 0.486
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Colombo, Andrea",
+      "best_candidate": "Mirra Andreeva",
+      "best_score": 0.571,
+      "second_score": 0.5
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Tai Sach",
+      "best_candidate": "Vitaliy Sachko",
+      "best_score": 0.727,
+      "second_score": 0.6
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Padgham, Eric",
+      "best_candidate": "Manas Dhamne",
+      "best_score": 0.5,
+      "second_score": 0.5
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Catry, Robin",
+      "best_candidate": "Mary Stoiana",
+      "best_score": 0.609,
+      "second_score": 0.571
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Sels, Jelle",
+      "best_candidate": "Laslo Djere",
+      "best_score": 0.571,
+      "second_score": 0.545
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Valerio Aboian",
+      "best_candidate": "Valeria Savinykh",
+      "best_score": 0.667,
+      "second_score": 0.6
+    },
+    {
+      "namespace": "tennis:atp",
+      "stake_name": "Maximus Jones",
+      "best_candidate": "Madison Keys",
+      "best_score": 0.64,
+      "second_score": 0.615
     },
     {
       "namespace": "tennis:atp",
@@ -215,13 +369,6 @@
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Maximus Jones",
-      "best_candidate": "Madison Keys",
-      "best_score": 0.64,
-      "second_score": 0.615
-    },
-    {
-      "namespace": "tennis:atp",
       "stake_name": "Samrej, Kasidit",
       "best_candidate": "Sayaka Ishii",
       "best_score": 0.538,
@@ -229,10 +376,10 @@
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Vales, Amit",
-      "best_candidate": "Alice Rame",
-      "best_score": 0.6,
-      "second_score": 0.571
+      "stake_name": "Gulin, Svyatoslav",
+      "best_candidate": "Elina Svitolina",
+      "best_score": 0.645,
+      "second_score": 0.519
     },
     {
       "namespace": "tennis:atp",
@@ -264,6 +411,13 @@
     },
     {
       "namespace": "tennis:atp",
+      "stake_name": "Vales, Amit",
+      "best_candidate": "Alice Rame",
+      "best_score": 0.6,
+      "second_score": 0.571
+    },
+    {
+      "namespace": "tennis:atp",
       "stake_name": "Naoya Honda",
       "best_candidate": "Anna Bondar",
       "best_score": 0.636,
@@ -292,13 +446,6 @@
     },
     {
       "namespace": "tennis:atp",
-      "stake_name": "Gulin, Svyatoslav",
-      "best_candidate": "Elina Svitolina",
-      "best_score": 0.645,
-      "second_score": 0.519
-    },
-    {
-      "namespace": "tennis:atp",
       "stake_name": "Heck H / Miyoshi K",
       "best_candidate": "Kenta Miyoshi",
       "best_score": 0.621,
@@ -310,34 +457,6 @@
       "best_candidate": "Lea Nilsson",
       "best_score": 0.545,
       "second_score": 0.471
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "St Kitts And Nevis Patriots Srl",
-      "best_candidate": "Tamil Union Cricket and Athletic Club",
-      "best_score": 0.412,
-      "second_score": 0.408
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Guyana Amazon Warriors Srl",
-      "best_candidate": "Moors Sports Club",
-      "best_score": 0.419,
-      "second_score": 0.391
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Joburg Super Kings Srl",
-      "best_candidate": "Biratnagar Kings",
-      "best_score": 0.526,
-      "second_score": 0.489
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Paarl Royals Srl",
-      "best_candidate": "Kandy Royals",
-      "best_score": 0.571,
-      "second_score": 0.5
     },
     {
       "namespace": "cricket:t20",
@@ -354,76 +473,6 @@
       "second_score": 0.552
     },
     {
-      "namespace": "cricket:t20",
-      "stake_name": "Southern Jaguars",
-      "best_candidate": "Southern Brave",
-      "best_score": 0.667,
-      "second_score": 0.519
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Central Super Girls",
-      "best_candidate": "Manchester Super Giants",
-      "best_score": 0.667,
-      "second_score": 0.438
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Barbados Royals Srl",
-      "best_candidate": "Panadura Sports Club",
-      "best_score": 0.359,
-      "second_score": 0.345
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Trinbago Knight Riders SRL",
-      "best_candidate": "Otago Volts",
-      "best_score": 0.378,
-      "second_score": 0.343
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "England SRL",
-      "best_candidate": "England",
-      "best_score": 0.778,
-      "second_score": 0.632
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "New Zealand SRL",
-      "best_candidate": "New Zealand",
-      "best_score": 0.846,
-      "second_score": 0.615
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Otago Srl",
-      "best_candidate": "Otago Volts",
-      "best_score": 0.7,
-      "second_score": 0.5
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Central Districts Srl",
-      "best_candidate": "Central Stags",
-      "best_score": 0.647,
-      "second_score": 0.615
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Gujarat Titans Srl",
-      "best_candidate": "Bahrain",
-      "best_score": 0.4,
-      "second_score": 0.389
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Mumbai Indians SRL",
-      "best_candidate": "Uganda",
-      "best_score": 0.417,
-      "second_score": 0.387
-    },
-    {
       "namespace": "cricket:all",
       "stake_name": "Sialkot Blues",
       "best_candidate": "Sinhalese Sports Club",
@@ -438,46 +487,11 @@
       "second_score": 0.435
     },
     {
-      "namespace": "cricket:t20",
-      "stake_name": "West Indies Srl",
-      "best_candidate": "West Indies",
-      "best_score": 0.846,
-      "second_score": 0.516
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Pakistan SRL",
-      "best_candidate": "Pakistan",
-      "best_score": 0.8,
-      "second_score": 0.556
-    },
-    {
       "namespace": "cricket:all",
-      "stake_name": "Peshawar Blues",
-      "best_candidate": "Police Sports Club",
-      "best_score": 0.438,
-      "second_score": 0.435
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Islamabad Region",
-      "best_candidate": "Bahrain",
-      "best_score": 0.435,
+      "stake_name": "Nepal",
+      "best_candidate": "New South Wales",
+      "best_score": 0.4,
       "second_score": 0.4
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Karachi Kings Srl",
-      "best_candidate": "Bahrain",
-      "best_score": 0.417,
-      "second_score": 0.414
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Rawalpindiz Srl",
-      "best_candidate": "Auckland Aces",
-      "best_score": 0.429,
-      "second_score": 0.37
     },
     {
       "namespace": "cricket:all",
@@ -509,17 +523,17 @@
     },
     {
       "namespace": "cricket:t20",
-      "stake_name": "Mi Cape Town Srl",
-      "best_candidate": "Dubai Capitals",
-      "best_score": 0.467,
-      "second_score": 0.452
+      "stake_name": "West Indies Srl",
+      "best_candidate": "West Indies",
+      "best_score": 0.846,
+      "second_score": 0.516
     },
     {
       "namespace": "cricket:t20",
-      "stake_name": "Durban Super Giants Srl",
-      "best_candidate": "Manchester Super Giants",
-      "best_score": 0.652,
-      "second_score": 0.564
+      "stake_name": "Pakistan SRL",
+      "best_candidate": "Pakistan",
+      "best_score": 0.8,
+      "second_score": 0.556
     },
     {
       "namespace": "cricket:all",
@@ -529,18 +543,74 @@
       "second_score": 0.4
     },
     {
+      "namespace": "cricket:all",
+      "stake_name": "Peshawar Blues",
+      "best_candidate": "Police Sports Club",
+      "best_score": 0.438,
+      "second_score": 0.435
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Islamabad Region",
+      "best_candidate": "Bahrain",
+      "best_score": 0.435,
+      "second_score": 0.4
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Gujarat Titans Srl",
+      "best_candidate": "Bahrain",
+      "best_score": 0.4,
+      "second_score": 0.389
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Mumbai Indians SRL",
+      "best_candidate": "Uganda",
+      "best_score": 0.417,
+      "second_score": 0.387
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Southern Jaguars",
+      "best_candidate": "Southern Brave",
+      "best_score": 0.667,
+      "second_score": 0.519
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Central Super Girls",
+      "best_candidate": "Manchester Super Giants",
+      "best_score": 0.667,
+      "second_score": 0.438
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Karachi Kings Srl",
+      "best_candidate": "Bahrain",
+      "best_score": 0.417,
+      "second_score": 0.414
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Rawalpindiz Srl",
+      "best_candidate": "Auckland Aces",
+      "best_score": 0.429,
+      "second_score": 0.37
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Central Districts Srl",
+      "best_candidate": "Central Stags",
+      "best_score": 0.647,
+      "second_score": 0.615
+    },
+    {
       "namespace": "cricket:t20",
       "stake_name": "England U19",
       "best_candidate": "England",
       "best_score": 0.778,
       "second_score": 0.632
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Nepal",
-      "best_candidate": "New South Wales",
-      "best_score": 0.4,
-      "second_score": 0.4
     },
     {
       "namespace": "cricket:all",
@@ -555,6 +625,20 @@
       "best_candidate": "Queensland",
       "best_score": 0.522,
       "second_score": 0.462
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Fidelity Titans",
+      "best_candidate": "Titans",
+      "best_score": 0.571,
+      "second_score": 0.516
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "South Western Districts",
+      "best_candidate": "Southern Brave",
+      "best_score": 0.541,
+      "second_score": 0.514
     },
     {
       "namespace": "cricket:t20",
@@ -585,27 +669,6 @@
       "second_score": 0.387
     },
     {
-      "namespace": "cricket:t20",
-      "stake_name": "Fidelity Titans",
-      "best_candidate": "Titans",
-      "best_score": 0.571,
-      "second_score": 0.516
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "South Western Districts",
-      "best_candidate": "Southern Brave",
-      "best_score": 0.541,
-      "second_score": 0.514
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Central Districts Srl",
-      "best_candidate": "Central Stags",
-      "best_score": 0.647,
-      "second_score": 0.615
-    },
-    {
       "namespace": "cricket:all",
       "stake_name": "Kolkata Knight Riders SRL",
       "best_candidate": "Northern Districts",
@@ -618,20 +681,6 @@
       "best_candidate": "Burgher Recreation Club",
       "best_score": 0.391,
       "second_score": 0.364
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Muscat Thunders",
-      "best_candidate": "Auckland Aces",
-      "best_score": 0.5,
-      "second_score": 0.4
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Yalla Shabab Giants",
-      "best_candidate": "Central Stags",
-      "best_score": 0.438,
-      "second_score": 0.4
     },
     {
       "namespace": "cricket:all",
@@ -649,6 +698,20 @@
     },
     {
       "namespace": "cricket:all",
+      "stake_name": "Muscat Thunders",
+      "best_candidate": "Auckland Aces",
+      "best_score": 0.5,
+      "second_score": 0.4
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Yalla Shabab Giants",
+      "best_candidate": "Central Stags",
+      "best_score": 0.438,
+      "second_score": 0.4
+    },
+    {
+      "namespace": "cricket:all",
       "stake_name": "Baroda",
       "best_candidate": "Bahrain",
       "best_score": 0.615,
@@ -662,32 +725,18 @@
       "second_score": 0.615
     },
     {
-      "namespace": "cricket:t20",
-      "stake_name": "Paarl Royals Srl",
-      "best_candidate": "Kandy Royals",
-      "best_score": 0.571,
-      "second_score": 0.5
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Pretoria Capitals Srl",
-      "best_candidate": "Dubai Capitals",
-      "best_score": 0.571,
-      "second_score": 0.533
+      "namespace": "cricket:all",
+      "stake_name": "Nairobi Lions",
+      "best_candidate": "Otago Volts",
+      "best_score": 0.417,
+      "second_score": 0.364
     },
     {
       "namespace": "cricket:all",
-      "stake_name": "Lucknow Super Giants Srl",
-      "best_candidate": "Police Sports Club",
-      "best_score": 0.476,
-      "second_score": 0.439
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Royal Challengers Bangalore SRL",
-      "best_candidate": "Sinhalese Sports Club",
-      "best_score": 0.385,
-      "second_score": 0.373
+      "stake_name": "Haryana Warriors",
+      "best_candidate": "Badureliya Sports Club",
+      "best_score": 0.421,
+      "second_score": 0.412
     },
     {
       "namespace": "cricket:all",
@@ -702,6 +751,20 @@
       "best_candidate": "Auckland Aces",
       "best_score": 0.409,
       "second_score": 0.353
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Mi Cape Town Srl",
+      "best_candidate": "Dubai Capitals",
+      "best_score": 0.467,
+      "second_score": 0.452
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Durban Super Giants Srl",
+      "best_candidate": "Manchester Super Giants",
+      "best_score": 0.652,
+      "second_score": 0.564
     },
     {
       "namespace": "cricket:all",
@@ -733,20 +796,6 @@
     },
     {
       "namespace": "cricket:all",
-      "stake_name": "Nairobi Lions",
-      "best_candidate": "Otago Volts",
-      "best_score": 0.417,
-      "second_score": 0.364
-    },
-    {
-      "namespace": "cricket:all",
-      "stake_name": "Haryana Warriors",
-      "best_candidate": "Badureliya Sports Club",
-      "best_score": 0.421,
-      "second_score": 0.412
-    },
-    {
-      "namespace": "cricket:all",
       "stake_name": "Kings XI Punjab SRL",
       "best_candidate": "Singapore",
       "best_score": 0.357,
@@ -774,11 +823,18 @@
       "second_score": 0.424
     },
     {
-      "namespace": "cricket:t20",
-      "stake_name": "Assam U23",
-      "best_candidate": "Assam",
-      "best_score": 0.714,
-      "second_score": 0.421
+      "namespace": "cricket:all",
+      "stake_name": "St Kitts And Nevis Patriots Srl",
+      "best_candidate": "Tamil Union Cricket and Athletic Club",
+      "best_score": 0.412,
+      "second_score": 0.408
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Barbados Royals Srl",
+      "best_candidate": "Panadura Sports Club",
+      "best_score": 0.359,
+      "second_score": 0.345
     },
     {
       "namespace": "cricket:all",
@@ -793,6 +849,48 @@
       "best_candidate": "Canterbury",
       "best_score": 0.769,
       "second_score": 0.483
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Paarl Royals Srl",
+      "best_candidate": "Kandy Royals",
+      "best_score": 0.571,
+      "second_score": 0.5
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Pretoria Capitals Srl",
+      "best_candidate": "Dubai Capitals",
+      "best_score": 0.571,
+      "second_score": 0.533
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Auckland Srl",
+      "best_candidate": "Auckland Aces",
+      "best_score": 0.8,
+      "second_score": 0.471
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Lucknow Super Giants Srl",
+      "best_candidate": "Police Sports Club",
+      "best_score": 0.476,
+      "second_score": 0.439
+    },
+    {
+      "namespace": "cricket:all",
+      "stake_name": "Royal Challengers Bangalore SRL",
+      "best_candidate": "Sinhalese Sports Club",
+      "best_score": 0.385,
+      "second_score": 0.373
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Assam U23",
+      "best_candidate": "Assam",
+      "best_score": 0.714,
+      "second_score": 0.421
     },
     {
       "namespace": "cricket:t20",
@@ -817,6 +915,20 @@
     },
     {
       "namespace": "cricket:t20",
+      "stake_name": "New Zealand SRL",
+      "best_candidate": "New Zealand",
+      "best_score": 0.846,
+      "second_score": 0.615
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "South Africa SRL",
+      "best_candidate": "South Africa",
+      "best_score": 0.857,
+      "second_score": 0.538
+    },
+    {
+      "namespace": "cricket:t20",
       "stake_name": "Goa U23",
       "best_candidate": "Goa",
       "best_score": 0.6,
@@ -828,6 +940,20 @@
       "best_candidate": "Mumbai",
       "best_score": 0.75,
       "second_score": 0.5
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Haryana U23",
+      "best_candidate": "Haryana",
+      "best_score": 0.778,
+      "second_score": 0.5
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Bengal U23",
+      "best_candidate": "Bengal",
+      "best_score": 0.75,
+      "second_score": 0.471
     },
     {
       "namespace": "cricket:t20",
@@ -887,6 +1013,20 @@
     },
     {
       "namespace": "cricket:t20",
+      "stake_name": "Sunrisers Eastern Cape Srl",
+      "best_candidate": "Sunrisers Leeds",
+      "best_score": 0.585,
+      "second_score": 0.49
+    },
+    {
+      "namespace": "cricket:t20",
+      "stake_name": "Joburg Super Kings Srl",
+      "best_candidate": "Biratnagar Kings",
+      "best_score": 0.526,
+      "second_score": 0.489
+    },
+    {
+      "namespace": "cricket:t20",
       "stake_name": "Punjab U23",
       "best_candidate": "Punjab",
       "best_score": 0.75,
@@ -901,17 +1041,17 @@
     },
     {
       "namespace": "cricket:t20",
-      "stake_name": "Haryana U23",
-      "best_candidate": "Haryana",
+      "stake_name": "Gujarat U23",
+      "best_candidate": "Gujarat",
       "best_score": 0.778,
-      "second_score": 0.5
+      "second_score": 0.421
     },
     {
       "namespace": "cricket:t20",
-      "stake_name": "Bengal U23",
-      "best_candidate": "Bengal",
-      "best_score": 0.75,
-      "second_score": 0.471
+      "stake_name": "Rajasthan U23",
+      "best_candidate": "Rajasthan",
+      "best_score": 0.818,
+      "second_score": 0.476
     },
     {
       "namespace": "cricket:t20",
@@ -926,20 +1066,6 @@
       "best_candidate": "Railways",
       "best_score": 0.8,
       "second_score": 0.5
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Gujarat U23",
-      "best_candidate": "Gujarat",
-      "best_score": 0.778,
-      "second_score": 0.421
-    },
-    {
-      "namespace": "cricket:t20",
-      "stake_name": "Rajasthan U23",
-      "best_candidate": "Rajasthan",
-      "best_score": 0.818,
-      "second_score": 0.476
     },
     {
       "namespace": "cricket:t20",
@@ -971,17 +1097,17 @@
     },
     {
       "namespace": "cricket:all",
-      "stake_name": "Sydney Thunder",
-      "best_candidate": "New South Wales",
-      "best_score": 0.414,
-      "second_score": 0.4
+      "stake_name": "Melbourne Renegades",
+      "best_candidate": "Wellington Firebirds",
+      "best_score": 0.462,
+      "second_score": 0.412
     },
     {
       "namespace": "cricket:all",
-      "stake_name": "Adelaide Strikers",
-      "best_candidate": "Leicestershire",
-      "best_score": 0.516,
-      "second_score": 0.462
+      "stake_name": "Perth Scorchers",
+      "best_candidate": "Somerset",
+      "best_score": 0.435,
+      "second_score": 0.414
     },
     {
       "namespace": "cricket:all",
@@ -999,17 +1125,31 @@
     },
     {
       "namespace": "cricket:all",
-      "stake_name": "Melbourne Renegades",
-      "best_candidate": "Wellington Firebirds",
-      "best_score": 0.462,
-      "second_score": 0.412
+      "stake_name": "Sydney Thunder",
+      "best_candidate": "New South Wales",
+      "best_score": 0.414,
+      "second_score": 0.4
     },
     {
       "namespace": "cricket:all",
-      "stake_name": "Perth Scorchers",
-      "best_candidate": "Somerset",
-      "best_score": 0.435,
-      "second_score": 0.414
+      "stake_name": "Adelaide Strikers",
+      "best_candidate": "Leicestershire",
+      "best_score": 0.516,
+      "second_score": 0.462
+    },
+    {
+      "namespace": "dota-2:all",
+      "stake_name": "Aurora",
+      "best_candidate": "Aurora Gaming",
+      "best_score": 0.632,
+      "second_score": 0.545
+    },
+    {
+      "namespace": "dota-2:all",
+      "stake_name": "Inner Circle",
+      "best_candidate": "Inner Circle x Insanity",
+      "best_score": 0.686,
+      "second_score": 0.48
     },
     {
       "namespace": "basketball:nba",
