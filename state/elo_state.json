@@ -3,20 +3,20 @@
   "ratings": {
     "american-football:nfl": {
       "san francisco 49ers": {
-        "elo": 1610.4603462891585,
-        "games": 53
+        "elo": 1617.8605045906445,
+        "games": 54
       },
       "new york jets": {
         "elo": 1371.0733933375586,
         "games": 52
       },
       "miami dolphins": {
-        "elo": 1377.4434860512342,
-        "games": 50
+        "elo": 1374.518379598113,
+        "games": 51
       },
       "buffalo bills": {
-        "elo": 1658.9559638457263,
-        "games": 55
+        "elo": 1647.4857887763094,
+        "games": 56
       },
       "baltimore ravens": {
         "elo": 1514.4906885298303,
@@ -27,32 +27,32 @@
         "games": 51
       },
       "jacksonville jaguars": {
-        "elo": 1549.0757224411109,
-        "games": 51
-      },
-      "cleveland browns": {
-        "elo": 1443.6013728318553,
-        "games": 50
-      },
-      "tennessee titans": {
-        "elo": 1340.53264983685,
-        "games": 50
-      },
-      "minnesota vikings": {
-        "elo": 1576.0287842955436,
-        "games": 51
-      },
-      "carolina panthers": {
-        "elo": 1486.5048183153533,
+        "elo": 1541.5353872427397,
         "games": 52
       },
-      "los angeles chargers": {
-        "elo": 1453.1507438599506,
+      "cleveland browns": {
+        "elo": 1455.0469588010594,
+        "games": 51
+      },
+      "tennessee titans": {
+        "elo": 1353.1453648381516,
+        "games": 51
+      },
+      "minnesota vikings": {
+        "elo": 1582.2157644289289,
+        "games": 52
+      },
+      "carolina panthers": {
+        "elo": 1480.317838181968,
         "games": 53
       },
-      "new england patriots": {
-        "elo": 1557.5039922608912,
+      "los angeles chargers": {
+        "elo": 1444.6351675786675,
         "games": 54
+      },
+      "new england patriots": {
+        "elo": 1568.974167330308,
+        "games": 55
       },
       "seattle seahawks": {
         "elo": 1581.6415726066132,
@@ -63,72 +63,72 @@
         "games": 51
       },
       "new orleans saints": {
-        "elo": 1387.643254320242,
-        "games": 50
-      },
-      "washington commanders": {
-        "elo": 1483.4621411166177,
-        "games": 53
-      },
-      "new york giants": {
-        "elo": 1468.010714818212,
-        "games": 50
-      },
-      "detroit lions": {
-        "elo": 1581.3065026882425,
-        "games": 52
-      },
-      "tampa bay buccaneers": {
-        "elo": 1455.1088093817025,
+        "elo": 1380.6724545956463,
         "games": 51
       },
-      "green bay packers": {
-        "elo": 1546.2973160910217,
+      "washington commanders": {
+        "elo": 1470.849426115316,
+        "games": 54
+      },
+      "new york giants": {
+        "elo": 1460.6105565167259,
+        "games": 51
+      },
+      "detroit lions": {
+        "elo": 1588.9109418093744,
+        "games": 53
+      },
+      "tampa bay buccaneers": {
+        "elo": 1463.6243856629856,
         "games": 52
+      },
+      "green bay packers": {
+        "elo": 1553.2681158156174,
+        "games": 53
       },
       "indianapolis colts": {
         "elo": 1413.5154341160423,
         "games": 51
       },
       "arizona cardinals": {
-        "elo": 1382.4921766101838,
-        "games": 52
+        "elo": 1394.874321161435,
+        "games": 53
       },
       "los angeles rams": {
         "elo": 1595.5702916782968,
         "games": 56
       },
       "denver broncos": {
-        "elo": 1633.930017578087,
-        "games": 53
+        "elo": 1636.8551240312083,
+        "games": 54
       },
       "pittsburgh steelers": {
-        "elo": 1537.0424302522372,
-        "games": 52
+        "elo": 1545.11613504815,
+        "games": 53
       },
       "kansas city chiefs": {
         "elo": 1541.2043786324439,
         "games": 54
       },
       "cincinnati bengals": {
-        "elo": 1544.1804790795888,
-        "games": 50
+        "elo": 1532.7348931103847,
+        "games": 51
       },
       "houston texans": {
-        "elo": 1519.2693546577111,
-        "games": 54
-      },
-      "chicago bears": {
-        "elo": 1586.3220049816325,
-        "games": 52
-      },
-      "philadelphia eagles": {
-        "elo": 1516.8774334932998,
+        "elo": 1511.1956498617983,
         "games": 55
       },
+      "chicago bears": {
+        "elo": 1593.8623401800037,
+        "games": 53
+      },
+      "philadelphia eagles": {
+        "elo": 1504.4952889420485,
+        "games": 56
+      },
       "atlanta falcons": {
-        "elo": 1446.4269045874971,
-        "games": 50
+        "elo": 1438.8224654663652,
+        "games": 51
       },
       "nfc": {
         "elo": 1519.5136723864475,
@@ -141,16 +141,16 @@
     },
     "basketball:nba": {
       "oklahoma city thunder": {
-        "elo": 1578.9144634735312,
-        "games": 133
+        "elo": 1568.3527698986645,
+        "games": 134
       },
       "indiana pacers": {
         "elo": 1359.7393574082296,
         "games": 115
       },
       "new york knicks": {
-        "elo": 1607.6883305911012,
-        "games": 134
+        "elo": 1590.0977591838302,
+        "games": 135
       },
       "philadelphia 76ers": {
         "elo": 1602.6367090996614,
@@ -165,12 +165,12 @@
         "games": 1
       },
       "los angeles lakers": {
-        "elo": 1619.378667428663,
-        "games": 125
+        "elo": 1629.9403610035297,
+        "games": 126
       },
       "phoenix suns": {
-        "elo": 1470.3177236049892,
-        "games": 118
+        "elo": 1466.0560830163413,
+        "games": 119
       },
       "brooklyn nets": {
         "elo": 1351.8292288770785,
@@ -185,16 +185,16 @@
         "games": 115
       },
       "orlando magic": {
-        "elo": 1551.478092520572,
-        "games": 119
+        "elo": 1562.2648463011294,
+        "games": 120
       },
       "denver nuggets": {
-        "elo": 1572.5535379648093,
-        "games": 118
+        "elo": 1574.7802580913212,
+        "games": 119
       },
       "minnesota timberwolves": {
-        "elo": 1623.6494009006199,
-        "games": 129
+        "elo": 1627.5338206932672,
+        "games": 130
       },
       "melbourne pnx": {
         "elo": 1491.9406180257274,
@@ -209,12 +209,12 @@
         "games": 116
       },
       "milwaukee bucks": {
-        "elo": 1377.0737455226429,
-        "games": 114
+        "elo": 1367.5465525014527,
+        "games": 115
       },
       "houston rockets": {
-        "elo": 1637.2707791329653,
-        "games": 117
+        "elo": 1641.5324197216132,
+        "games": 118
       },
       "atlanta hawks": {
         "elo": 1598.6680151297069,
@@ -245,16 +245,16 @@
         "games": 121
       },
       "cleveland cavaliers": {
-        "elo": 1518.8693277113284,
-        "games": 129
+        "elo": 1508.082573930771,
+        "games": 130
       },
       "chicago bulls": {
         "elo": 1416.7002010948058,
         "games": 113
       },
       "utah jazz": {
-        "elo": 1333.5129995748123,
-        "games": 113
+        "elo": 1343.0401925960025,
+        "games": 114
       },
       "boston celtics": {
         "elo": 1645.5304271717448,
@@ -265,16 +265,16 @@
         "games": 119
       },
       "sacramento kings": {
-        "elo": 1271.7127599045598,
-        "games": 112
+        "elo": 1269.4860397780478,
+        "games": 113
       },
       "la clippers": {
-        "elo": 1436.481485850124,
-        "games": 111
+        "elo": 1432.5970660574767,
+        "games": 112
       },
       "washington wizards": {
-        "elo": 1322.3419756420656,
-        "games": 111
+        "elo": 1339.9325470493366,
+        "games": 112
       },
       "team stars": {
         "elo": 1511.9365898911924,
@@ -299,16 +299,16 @@
         "games": 124
       },
       "edmonton oilers": {
-        "elo": 1552.6032797801086,
-        "games": 132
+        "elo": 1559.870316984337,
+        "games": 133
       },
       "dallas stars": {
         "elo": 1588.2636706365633,
         "games": 127
       },
       "st louis blues": {
-        "elo": 1512.8957119381544,
-        "games": 121
+        "elo": 1522.1197824390727,
+        "games": 122
       },
       "new jersey devils": {
         "elo": 1613.2875505803954,
@@ -319,12 +319,12 @@
         "games": 121
       },
       "nashville predators": {
-        "elo": 1510.882860857645,
-        "games": 121
+        "elo": 1501.6587903567267,
+        "games": 122
       },
       "ottawa senators": {
-        "elo": 1549.4061770248675,
-        "games": 128
+        "elo": 1559.9366520936576,
+        "games": 129
       },
       "toronto maple leafs": {
         "elo": 1395.496041664372,
@@ -343,8 +343,8 @@
         "games": 119
       },
       "winnipeg jets": {
-        "elo": 1468.2603862301085,
-        "games": 123
+        "elo": 1457.927488301124,
+        "games": 124
       },
       "minnesota wild": {
         "elo": 1569.6629204353408,
@@ -355,8 +355,8 @@
         "games": 124
       },
       "anaheim ducks": {
-        "elo": 1431.6900521575021,
-        "games": 135
+        "elo": 1442.0229500864866,
+        "games": 136
       },
       "new york islanders": {
         "elo": 1467.272476323898,
@@ -375,8 +375,8 @@
         "games": 134
       },
       "san jose sharks": {
-        "elo": 1446.806227824225,
-        "games": 124
+        "elo": 1437.4892608608461,
+        "games": 125
       },
       "vegas golden knights": {
         "elo": 1556.580450283987,
@@ -387,24 +387,24 @@
         "games": 125
       },
       "seattle kraken": {
-        "elo": 1447.17041772732,
-        "games": 119
+        "elo": 1458.2728398262923,
+        "games": 120
       },
       "vancouver canucks": {
         "elo": 1293.210568399681,
         "games": 124
       },
       "buffalo sabres": {
-        "elo": 1510.6287919355234,
-        "games": 134
+        "elo": 1499.526369836551,
+        "games": 135
       },
       "montreal canadiens": {
-        "elo": 1542.8540860146627,
-        "games": 142
+        "elo": 1532.3236109458726,
+        "games": 143
       },
       "pittsburgh penguins": {
-        "elo": 1445.5742341757602,
-        "games": 128
+        "elo": 1454.8912011391392,
+        "games": 129
       },
       "carolina hurricanes": {
         "elo": 1695.282840477817,
@@ -419,8 +419,8 @@
         "games": 123
       },
       "chicago blackhawks": {
-        "elo": 1430.1744451742622,
-        "games": 122
+        "elo": 1422.9074079700338,
+        "games": 123
       }
     },
     "baseball:mlb": {
@@ -8925,16 +8925,16 @@
         "games": 4
       },
       "bhutan": {
-        "elo": 1480.001447882091,
-        "games": 6
+        "elo": 1471.5954320618478,
+        "games": 7
       },
       "myanmar": {
         "elo": 1463.029138219171,
         "games": 6
       },
       "bahrain": {
-        "elo": 1535.858448046976,
-        "games": 6
+        "elo": 1544.2644638672193,
+        "games": 7
       },
       "kuwait": {
         "elo": 1535.9723914182748,
@@ -9037,16 +9037,16 @@
         "games": 12
       },
       "sydney sixers": {
-        "elo": 1570.2835856767178,
-        "games": 10
+        "elo": 1579.0790106983084,
+        "games": 11
       },
       "adelaide strikers": {
         "elo": 1497.3459727018874,
         "games": 10
       },
       "perth scorchers": {
-        "elo": 1528.228163106677,
-        "games": 11
+        "elo": 1519.4327380850864,
+        "games": 12
       },
       "united states of america": {
         "elo": 1477.1986567942645,
@@ -9065,8 +9065,8 @@
         "games": 7
       },
       "baroda": {
-        "elo": 1558.1993064616438,
-        "games": 10
+        "elo": 1568.7016764676976,
+        "games": 11
       },
       "chandigarh": {
         "elo": 1488.979310149349,
@@ -9137,8 +9137,8 @@
         "games": 7
       },
       "andhra": {
-        "elo": 1575.6681337724406,
-        "games": 10
+        "elo": 1565.1657637663868,
+        "games": 11
       },
       "tripura": {
         "elo": 1454.9314750952658,
@@ -9221,28 +9221,28 @@
         "games": 6
       },
       "mi emirates": {
-        "elo": 1529.1395095033245,
-        "games": 6
-      },
-      "desert vipers": {
-        "elo": 1481.39605131752,
+        "elo": 1537.2283463013293,
         "games": 7
       },
+      "desert vipers": {
+        "elo": 1471.6759671914156,
+        "games": 8
+      },
       "gulf giants": {
-        "elo": 1516.9723943650106,
-        "games": 6
+        "elo": 1527.0438744759163,
+        "games": 7
       },
       "sharjah warriorz": {
-        "elo": 1461.9122686544872,
-        "games": 6
+        "elo": 1453.8234318564823,
+        "games": 7
       },
       "abu dhabi knight riders": {
-        "elo": 1519.4559100817935,
-        "games": 6
+        "elo": 1509.3844299708878,
+        "games": 7
       },
       "dubai capitals": {
-        "elo": 1491.1238660778642,
-        "games": 5
+        "elo": 1500.8439502039687,
+        "games": 6
       }
     },
     "cricket:all": {
@@ -9403,28 +9403,28 @@
         "games": 4
       },
       "queensland": {
-        "elo": 1486.5289392946001,
-        "games": 10
+        "elo": 1476.1976868171066,
+        "games": 11
       },
       "victoria": {
-        "elo": 1475.0158371742693,
-        "games": 10
+        "elo": 1485.3470896517629,
+        "games": 11
       },
       "western australia": {
-        "elo": 1501.3372072774077,
-        "games": 9
+        "elo": 1511.4850311836167,
+        "games": 10
       },
       "tasmania": {
-        "elo": 1517.0440326209277,
-        "games": 10
+        "elo": 1506.944922272323,
+        "games": 11
       },
       "new south wales": {
-        "elo": 1506.473509966705,
-        "games": 10
+        "elo": 1496.325686060496,
+        "games": 11
       },
       "south australia": {
-        "elo": 1513.60047366609,
-        "games": 9
+        "elo": 1523.6995840146947,
+        "games": 10
       },
       "kenya": {
         "elo": 1490.0570131072589,
@@ -9481,12 +9481,12 @@
         "games": 4
       },
       "canada": {
-        "elo": 1475.9513672704861,
-        "games": 7
+        "elo": 1466.6424392559722,
+        "games": 8
       },
       "united arab emirates": {
-        "elo": 1481.9008493883975,
-        "games": 12
+        "elo": 1492.421314101989,
+        "games": 13
       },
       "thailand": {
         "elo": 1528.3114337474124,
@@ -9517,12 +9517,12 @@
         "games": 8
       },
       "namibia": {
-        "elo": 1503.5338743659252,
-        "games": 12
+        "elo": 1513.754673119265,
+        "games": 13
       },
       "nepal": {
-        "elo": 1530.9152765568447,
-        "games": 8
+        "elo": 1539.7376155308295,
+        "games": 9
       },
       "australia": {
         "elo": 1533.486355909466,
@@ -9561,11 +9561,19 @@
         "games": 4
       },
       "italy": {
-        "elo": 1511.2064557909077,
-        "games": 1
+        "elo": 1500.985657037568,
+        "games": 2
       },
       "uganda": {
-        "elo": 1489.8083986655806,
+        "elo": 1480.9860596915958,
+        "games": 2
+      },
+      "jersey": {
+        "elo": 1489.4795352864085,
+        "games": 1
+      },
+      "kuwait": {
+        "elo": 1509.3089280145139,
         "games": 1
       }
     },
@@ -9583,8 +9591,8 @@
         "games": 73
       },
       "team resilience": {
-        "elo": 1521.9094109460316,
-        "games": 38
+        "elo": 1511.997593713689,
+        "games": 39
       },
       "iron wing": {
         "elo": 1486.1614087041141,
@@ -10487,8 +10495,8 @@
         "games": 1
       },
       "froglings": {
-        "elo": 1524.9732735164496,
-        "games": 64
+        "elo": 1534.8850907487922,
+        "games": 65
       },
       "ka4kanarskie cyxariki": {
         "elo": 1490.1149706698495,
@@ -15043,45 +15051,81 @@
         "p": 0.6808200778279212,
         "y": 0.0,
         "match_id": "espn:401873096"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3700079150743008,
+        "y": 0.0,
+        "match_id": "espn:401873095"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4277207015397954,
+        "y": 1.0,
+        "match_id": "espn:401873097"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3802219560565966,
+        "y": 0.0,
+        "match_id": "espn:401873098"
+      },
+      {
+        "kind": "binary",
+        "p": 0.34853998622978327,
+        "y": 0.0,
+        "match_id": "espn:401873099"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6229832400814441,
+        "y": 1.0,
+        "match_id": "espn:401873100"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5742211859358464,
+        "y": 1.0,
+        "match_id": "espn:401873101"
+      },
+      {
+        "kind": "binary",
+        "p": 0.36936424993491956,
+        "y": 1.0,
+        "match_id": "espn:401873102"
+      },
+      {
+        "kind": "binary",
+        "p": 0.8537446773439372,
+        "y": 1.0,
+        "match_id": "espn:401873103"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3808927724374372,
+        "y": 1.0,
+        "match_id": "espn:401873104"
+      },
+      {
+        "kind": "binary",
+        "p": 0.42649124652916137,
+        "y": 1.0,
+        "match_id": "espn:401873105"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6906509933307398,
+        "y": 1.0,
+        "match_id": "espn:401873106"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5963147602043636,
+        "y": 1.0,
+        "match_id": "espn:401873107"
       }
     ],
     "ice-hockey:nhl": [
-      {
-        "kind": "binary",
-        "p": 0.5414846272422177,
-        "y": 1.0,
-        "match_id": "espn:401803287"
-      },
-      {
-        "kind": "binary",
-        "p": 0.49674901238633645,
-        "y": 0.0,
-        "match_id": "espn:401803294"
-      },
-      {
-        "kind": "binary",
-        "p": 0.515660587649819,
-        "y": 0.0,
-        "match_id": "espn:401803288"
-      },
-      {
-        "kind": "binary",
-        "p": 0.7472093470787508,
-        "y": 1.0,
-        "match_id": "espn:401803289"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5001623696735968,
-        "y": 0.0,
-        "match_id": "espn:401803290"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5784154130368656,
-        "y": 1.0,
-        "match_id": "espn:401803291"
-      },
       {
         "kind": "binary",
         "p": 0.6193475780150367,
@@ -21045,51 +21089,45 @@
         "p": 0.1804961199658269,
         "y": 0.0,
         "match_id": "espn:401892870"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5341516518310542,
+        "y": 1.0,
+        "match_id": "espn:401892871"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5387964749540811,
+        "y": 1.0,
+        "match_id": "espn:401892872"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5265237534395049,
+        "y": 0.0,
+        "match_id": "espn:401892873"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3633518602114188,
+        "y": 0.0,
+        "match_id": "espn:401892874"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4833551035507765,
+        "y": 1.0,
+        "match_id": "espn:401892875"
+      },
+      {
+        "kind": "binary",
+        "p": 0.44487889505138256,
+        "y": 1.0,
+        "match_id": "espn:401892876"
       }
     ],
     "basketball:nba": [
-      {
-        "kind": "binary",
-        "p": 0.818613420965206,
-        "y": 1.0,
-        "match_id": "espn:401810544"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6660147135565154,
-        "y": 1.0,
-        "match_id": "espn:401810545"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5277001068181074,
-        "y": 1.0,
-        "match_id": "espn:401810546"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6199158288895575,
-        "y": 1.0,
-        "match_id": "espn:401810548"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6339148371550549,
-        "y": 1.0,
-        "match_id": "espn:401810550"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6167979444149607,
-        "y": 0.0,
-        "match_id": "espn:401810549"
-      },
-      {
-        "kind": "binary",
-        "p": 0.47554328732326007,
-        "y": 0.0,
-        "match_id": "espn:401810551"
-      },
       {
         "kind": "binary",
         "p": 0.4303244968853361,
@@ -27047,6 +27085,48 @@
         "p": 0.7517381196560073,
         "y": 0.0,
         "match_id": "espn:401909453"
+      },
+      {
+        "kind": "binary",
+        "p": 0.7869179705676019,
+        "y": 1.0,
+        "match_id": "espn:401937096"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5236403489404861,
+        "y": 1.0,
+        "match_id": "espn:401937097"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5393376890278648,
+        "y": 0.0,
+        "match_id": "espn:401937098"
+      },
+      {
+        "kind": "binary",
+        "p": 0.8795285703635457,
+        "y": 0.0,
+        "match_id": "espn:401937099"
+      },
+      {
+        "kind": "binary",
+        "p": 0.8057790103676324,
+        "y": 1.0,
+        "match_id": "espn:401937100"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5280846787433396,
+        "y": 0.0,
+        "match_id": "espn:401937101"
+      },
+      {
+        "kind": "binary",
+        "p": 0.8886639936743962,
+        "y": 1.0,
+        "match_id": "espn:401937102"
       }
     ],
     "baseball:mlb": [
@@ -46303,15 +46383,45 @@
         "p": 0.49921172757943433,
         "y": 1.0,
         "match_id": "cricsheet:1557460"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4397712510795259,
+        "y": 0.0,
+        "match_id": "cricsheet:1543986"
+      },
+      {
+        "kind": "binary",
+        "p": 0.50357400554528,
+        "y": 0.0,
+        "match_id": "cricsheet:1557461"
+      },
+      {
+        "kind": "binary",
+        "p": 0.42030079101216944,
+        "y": 0.0,
+        "match_id": "cricsheet:1565443"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5251185003026875,
+        "y": 0.0,
+        "match_id": "cricsheet:1546799"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4044418399002488,
+        "y": 0.0,
+        "match_id": "cricsheet:1557462"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5139957936947808,
+        "y": 1.0,
+        "match_id": "cricsheet:1557463"
       }
     ],
     "dota-2:all": [
-      {
-        "kind": "binary",
-        "p": 0.550649333162342,
-        "y": 1.0,
-        "match_id": "opendota:9022904766"
-      },
       {
         "kind": "binary",
         "p": 0.4239054346755797,
@@ -52305,6 +52415,12 @@
         "p": 0.4299802840810455,
         "y": 0.0,
         "match_id": "opendota:9124792639"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5044091383828703,
+        "y": 1.0,
+        "match_id": "opendota:9124853730"
       }
     ],
     "cricket:all": [
@@ -52757,6 +52873,24 @@
         "p": 0.5586318942832099,
         "y": 0.5,
         "match_id": "cricsheet:1544878"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5073911953104466,
+        "y": 0.0,
+        "match_id": "cricsheet:1544879"
+      },
+      {
+        "kind": "binary",
+        "p": 0.48343737612531834,
+        "y": 1.0,
+        "match_id": "cricsheet:1544880"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4950444825697703,
+        "y": 1.0,
+        "match_id": "cricsheet:1544881"
       }
     ],
     "cricket:odi": [
@@ -53682,7 +53816,19 @@
       "espn:401873092",
       "espn:401873086",
       "espn:401873094",
-      "espn:401873096"
+      "espn:401873096",
+      "espn:401873095",
+      "espn:401873097",
+      "espn:401873098",
+      "espn:401873099",
+      "espn:401873100",
+      "espn:401873101",
+      "espn:401873102",
+      "espn:401873103",
+      "espn:401873104",
+      "espn:401873105",
+      "espn:401873106",
+      "espn:401873107"
     ],
     "basketball:nba": [
       "espn:401766126",
@@ -55480,7 +55626,14 @@
       "espn:401909450",
       "espn:401909451",
       "espn:401909452",
-      "espn:401909453"
+      "espn:401909453",
+      "espn:401937096",
+      "espn:401937097",
+      "espn:401937098",
+      "espn:401937099",
+      "espn:401937100",
+      "espn:401937101",
+      "espn:401937102"
     ],
     "ice-hockey:nhl": [
       "espn:401777460",
@@ -57521,7 +57674,13 @@
       "espn:401892867",
       "espn:401892868",
       "espn:401892869",
-      "espn:401892870"
+      "espn:401892870",
+      "espn:401892871",
+      "espn:401892872",
+      "espn:401892873",
+      "espn:401892874",
+      "espn:401892875",
+      "espn:401892876"
     ],
     "baseball:mlb": [
       "espn:401832869",
@@ -72617,7 +72776,13 @@
       "cricsheet:1546797",
       "cricsheet:1546798",
       "cricsheet:1557460",
-      "cricsheet:1565442"
+      "cricsheet:1565442",
+      "cricsheet:1543986",
+      "cricsheet:1557461",
+      "cricsheet:1565443",
+      "cricsheet:1546799",
+      "cricsheet:1557462",
+      "cricsheet:1557463"
     ],
     "cricket:all": [
       "cricsheet:1513498",
@@ -72835,7 +73000,10 @@
       "cricsheet:1544878",
       "cricsheet:1552536",
       "cricsheet:1552537",
-      "cricsheet:1552538"
+      "cricsheet:1552538",
+      "cricsheet:1544879",
+      "cricsheet:1544880",
+      "cricsheet:1544881"
     ],
     "cricket:odi": [
       "cricsheet:1546000",
@@ -72917,7 +73085,11 @@
       "cricsheet:1525664",
       "cricsheet:1525665",
       "cricsheet:1561100",
-      "cricsheet:1561101"
+      "cricsheet:1561101",
+      "cricsheet:1561102",
+      "cricsheet:1561103",
+      "cricsheet:1561104",
+      "cricsheet:1561105"
     ],
     "dota-2:all": [
       "opendota:8944680063",
@@ -74781,20 +74953,21 @@
       "opendota:9124724735",
       "opendota:9124727699",
       "opendota:9124768413",
-      "opendota:9124792639"
+      "opendota:9124792639",
+      "opendota:9124853730"
     ]
   },
   "draw_stats": {
     "american-football:nfl": {
-      "total": 835,
+      "total": 847,
       "draws": 7
     },
     "basketball:nba": {
-      "total": 1796,
+      "total": 1803,
       "draws": 0
     },
     "ice-hockey:nhl": {
-      "total": 2039,
+      "total": 2045,
       "draws": 0
     },
     "baseball:mlb": {
@@ -74814,19 +74987,19 @@
       "draws": 5
     },
     "cricket:t20": {
-      "total": 692,
+      "total": 698,
       "draws": 5
     },
     "cricket:all": {
-      "total": 216,
+      "total": 219,
       "draws": 24
     },
     "cricket:odi": {
-      "total": 80,
+      "total": 84,
       "draws": 0
     },
     "dota-2:all": {
-      "total": 1862,
+      "total": 1863,
       "draws": 0
     }
   },
@@ -74836,37 +75009,37 @@
       "active": false,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "0ae6f76f6f2336545139bd69523131a2f2e01f0e6985b43bdd1dd7161354ffdf",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "2feb19ff67e2ec66cb14528563acf2ee1143a29fcd3cafdf2de71703c160c8d7",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": -0.03837082667290881,
-      "last_brier": 0.20472057720537895,
-      "evidence_samples": 75,
-      "evidence_total_samples": 75
+      "last_skill": -0.04150455492411509,
+      "last_brier": 0.2068372581339681,
+      "evidence_samples": 78,
+      "evidence_total_samples": 78
     },
     "american-football:nfl": {
       "policy_version": 2,
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "0cbae73130741236540c87d76fceca49a0542c5d6b31c2093d11077fbb1d3400",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "dc77fbd8f29af9e2a0aad2b91fd3b86cf26f12504e7de35e61b50addbef04381",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.09581851084935822,
-      "last_brier": 0.22369450041586864,
+      "last_skill": 0.10685708618381029,
+      "last_brier": 0.22069561400398105,
       "evidence_samples": 200,
-      "evidence_total_samples": 749
+      "evidence_total_samples": 761
     },
     "basketball:nba": {
       "policy_version": 2,
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "d9e0c45c8d4c14c56f7b70bfc5a1632d67e6f442153853caeabf4efc9a20cb49",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "0559d95ef5aa2ace90701d5e90ab68f933c8f73289bddb1c65569f22b4e056d1",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.07955547022338216,
-      "last_brier": 0.23001908799117662,
+      "last_skill": 0.0582999322236325,
+      "last_brier": 0.2352131344288423,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -74875,11 +75048,11 @@
       "active": false,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "c9e8a53ecfc49ef268858a333b57562e67cd8d087503ec49956fcd5d84a1b831",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "cc445b5ac42a935c15b6936f8a555066a176f698b6538fb2a8686875527ee686",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.0035915539955341247,
-      "last_brier": 0.24661109038610565,
+      "last_skill": -0.0003336857301579066,
+      "last_brier": 0.24758258721821444,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -74915,7 +75088,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "821cd5979b8513ef47d4149cd7246d92bf276f61317a5b61218657e7901e1ec5",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.05216889731885277,
       "last_brier": 0.23674451367218374,
@@ -74940,13 +75113,13 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "251566b79df050ebd3aa9a6b308c939cf03bb51705a4353a2311abdb554c66a2",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "5d44abd15026822cc5566d1e74e59e3dbc96592e3a7178f0eda0b3f05fa971ff",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.04708769721358508,
-      "last_brier": 0.23150408826006622,
+      "last_skill": 0.04975158782511946,
+      "last_brier": 0.2302867636380062,
       "evidence_samples": 200,
-      "evidence_total_samples": 208
+      "evidence_total_samples": 214
     },
     "cricket:odi": {
       "policy_version": 2,
@@ -74966,11 +75139,11 @@
       "active": false,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "8dcd45cc9e10bbc48f626d2b26ee3f5cbe62186d4f1599a954e10178093e3186",
+      "last_evidence_fingerprint": "73095b9b806143527f14e111a3b951cdda4aca1421ee120dd4a1aa9d936a8c3f",
       "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": -0.018939800980091848,
-      "last_brier": 0.24821373551875048,
+      "last_skill": -0.025108636482760627,
+      "last_brier": 0.24887074922210148,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     }
