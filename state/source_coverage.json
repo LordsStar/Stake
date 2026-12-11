@@ -1,20 +1,17 @@
 {
-  "generated_at": "2026-12-10T23:10:49.340961+00:00",
-  "targets_in_snapshot": 209,
+  "generated_at": "2026-12-11T15:26:12.130038+00:00",
+  "targets_in_snapshot": 231,
   "targets_processed": 24,
   "matched": [],
   "unmatched": [
-    "soccer/soccer/f124f5cb-043a-4925-b27a-a12750fcf0c9/7006784c-537f-40ac-b04f-ec0bcb2bd73e: sin liga equivalente segura (no_exact_match)",
-    "soccer/soccer/f2dc7263-096a-4c8b-a468-b48bfd60d73c/75e37056-417a-4692-a121-f805c10d8194: sin liga equivalente segura (no_exact_match)",
-    "soccer/soccer/fad34360-a769-4058-aafe-01e6a6ad5fff/c47b9496-871d-42f4-8442-c24e5729a9c5: sin liga equivalente segura (no_exact_match)",
     "soccer/soccer/faf132ff-e63e-475c-9cc6-5be05e88bf08/d7cebc4a-a25f-4e7c-8511-3ed7f37eaeb8: sin liga equivalente segura (no_exact_match)",
     "soccer/soccer/fb103517-c590-414b-bddc-8f575d9887c3/0ddca5d6-4a84-4cd3-9963-6d404d3a9423: sin liga equivalente segura (no_exact_match)",
     "soccer/soccer/fb715488-a567-4691-9e3d-73f43d441dea/e870b46e-fa3d-4e9d-a005-a5746fbfcabb: sin liga equivalente segura (no_exact_match)",
     "soccer/soccer/fcc2c9fb-80e4-4b74-bb3e-752981e19308/084a7296-134f-4e5d-89b9-3fb2a8a55302: sin liga equivalente segura (no_exact_match)",
     "soccer/soccer/fcc2c9fb-80e4-4b74-bb3e-752981e19308/091330e7-805e-4edf-b4c2-0f8f4ff6a236: sin liga equivalente segura (no_exact_match)",
     "soccer/soccer/fcc2c9fb-80e4-4b74-bb3e-752981e19308/f5c7015e-ce2e-4901-bd4b-7f563bb6fba3: sin liga equivalente segura (no_exact_match)",
-    "table-tennis/table-tennis/766639e0-8098-47ad-8e33-85e9717746e3/b59b1934-0973-4bb1-ada3-df1d253565da: sin liga equivalente segura (no_exact_match)",
-    "table-tennis/table-tennis/766639e0-8098-47ad-8e33-85e9717746e3/e7ae7b0f-eb30-4a81-bd07-0de3775945d9: sin liga equivalente segura (no_exact_match)",
+    "soccer/soccer/fdb02332-fde1-491b-aa0c-463f00683399/bc8d0d08-8fd6-4fbb-b30e-2379901fd569: sin liga equivalente segura (no_exact_match)",
+    "table-tennis/table-tennis/3873b67e-53fb-42d8-9229-77533927949c/0ff7b9ac-f67e-4688-80a9-6f5943d1a4fb: sin liga equivalente segura (no_exact_match)",
     "tennis/tennis/5102f1bc-58c5-435e-aff4-d9c71c0ad30c/de193434-f71d-4987-800e-bd1b9d3816a2: sin liga equivalente segura (no_exact_match)",
     "tennis/tennis/bf9bedea-647d-49ec-b135-1969dcf1d3ba/2b656ff6-13f2-4283-8135-afea738b8b00: sin liga equivalente segura (no_exact_match)",
     "tennis/tennis/bf9bedea-647d-49ec-b135-1969dcf1d3ba/525dfe40-2587-4a4c-9877-2d2a895c8c7f: sin liga equivalente segura (no_exact_match)",
@@ -26,17 +23,20 @@
     "tennis/tennis/d274916b-d7f9-455e-8f02-b4727d50d0e8/a8aec6b3-d70a-47d2-9352-a3919e92c4ee: sin liga equivalente segura (no_exact_match)",
     "tennis/tennis/da195090-d884-4b6e-9c35-90718fd3fa95/6151ca26-bfc7-45d3-9cb7-54d1b5108fd2: sin liga equivalente segura (no_exact_match)",
     "valorant/valorant/c900417e-93ee-4395-9d63-f8f9571f2e78/07065156-7668-41a8-8eff-fe8780e76c25: sin liga equivalente segura (no_exact_match)",
+    "valorant/valorant/c900417e-93ee-4395-9d63-f8f9571f2e78/14de932c-770d-4238-b324-d2d5dcdc24f4: sin liga equivalente segura (no_exact_match)",
     "valorant/valorant/c900417e-93ee-4395-9d63-f8f9571f2e78/8854a733-ffe2-43aa-9126-4d7bbac42440: sin liga equivalente segura (no_exact_match)",
-    "valorant/valorant/c900417e-93ee-4395-9d63-f8f9571f2e78/be826649-51cb-47cc-86ae-f8d5f069eb70: sin liga equivalente segura (no_exact_match)"
+    "valorant/valorant/c900417e-93ee-4395-9d63-f8f9571f2e78/8d9d8d0b-8b2f-448e-aaa7-52d0824f0cf3: sin liga equivalente segura (no_exact_match)",
+    "valorant/valorant/c900417e-93ee-4395-9d63-f8f9571f2e78/be826649-51cb-47cc-86ae-f8d5f069eb70: sin liga equivalente segura (no_exact_match)",
+    "volleyball/volleyball/0cb6528c-292f-4143-88e4-9bc8e156f721/065733eb-d148-46dc-9653-08f200e1af3a: sin liga equivalente segura (no_exact_match)"
   ],
   "rows_collected": 754,
-  "rows_added": 31,
+  "rows_added": 7,
   "schema_rejections": [],
   "auxiliary_sources": {
     "Cricsheet": 311,
     "OpenDota": 443,
     "League of Legends": 0
   },
-  "next_league_cursor": 185,
+  "next_league_cursor": 209,
   "note": "Cobertura de fuentes gratuitas; una liga sin match no se aproxima ni se fabrica."
 }
