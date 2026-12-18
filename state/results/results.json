@@ -331306,13 +331306,26 @@
     "league": "professional",
     "event_id": "opendota:9147085806",
     "start_time": "2026-12-16T06:55:57+00:00",
-    "home_name": "Chile",
+    "home_name": "Argentina",
     "away_name": "Belarus",
     "home_score": 0,
     "away_score": 1,
     "status": "final",
     "source": "opendota",
-    "score_encoding": "winner_indicator"
+    "score_encoding": "winner_indicator",
+    "correction_history": [
+      {
+        "corrected_at": "2026-12-18T13:03:19.152970+00:00",
+        "changed": {
+          "home_name": {
+            "before": "Chile",
+            "after": "Argentina"
+          }
+        }
+      }
+    ],
+    "result_updated_at": "2026-12-18T13:03:19.152972+00:00",
+    "revision": 2
   },
   {
     "sport": "dota-2",
@@ -331898,13 +331911,26 @@
     "league": "professional",
     "event_id": "opendota:9147289841",
     "start_time": "2026-12-16T09:47:04+00:00",
-    "home_name": "Chile",
+    "home_name": "Argentina",
     "away_name": "South Africa",
     "home_score": 0,
     "away_score": 1,
     "status": "final",
     "source": "opendota",
-    "score_encoding": "winner_indicator"
+    "score_encoding": "winner_indicator",
+    "correction_history": [
+      {
+        "corrected_at": "2026-12-18T13:03:19.152936+00:00",
+        "changed": {
+          "home_name": {
+            "before": "Chile",
+            "after": "Argentina"
+          }
+        }
+      }
+    ],
+    "result_updated_at": "2026-12-18T13:03:19.152938+00:00",
+    "revision": 2
   },
   {
     "sport": "dota-2",
@@ -332469,12 +332495,25 @@
     "event_id": "opendota:9149360319",
     "start_time": "2026-12-17T08:22:03+00:00",
     "home_name": "Greece",
-    "away_name": "Chile",
+    "away_name": "Argentina",
     "home_score": 1,
     "away_score": 0,
     "status": "final",
     "source": "opendota",
-    "score_encoding": "winner_indicator"
+    "score_encoding": "winner_indicator",
+    "correction_history": [
+      {
+        "corrected_at": "2026-12-18T13:03:19.152837+00:00",
+        "changed": {
+          "away_name": {
+            "before": "Chile",
+            "after": "Argentina"
+          }
+        }
+      }
+    ],
+    "result_updated_at": "2026-12-18T13:03:19.152853+00:00",
+    "revision": 2
   },
   {
     "sport": "dota-2",
@@ -332520,13 +332559,26 @@
     "league": "professional",
     "event_id": "opendota:9149233860",
     "start_time": "2026-12-17T06:17:19+00:00",
-    "home_name": "Chile",
+    "home_name": "Argentina",
     "away_name": "New Zealand",
     "home_score": 1,
     "away_score": 0,
     "status": "final",
     "source": "opendota",
-    "score_encoding": "winner_indicator"
+    "score_encoding": "winner_indicator",
+    "correction_history": [
+      {
+        "corrected_at": "2026-12-18T13:03:19.152879+00:00",
+        "changed": {
+          "home_name": {
+            "before": "Chile",
+            "after": "Argentina"
+          }
+        }
+      }
+    ],
+    "result_updated_at": "2026-12-18T13:03:19.152881+00:00",
+    "revision": 2
   },
   {
     "sport": "dota-2",
@@ -333133,6 +333185,205 @@
     "start_time": "2026-12-18T03:00:41+00:00",
     "home_name": "Mongolia",
     "away_name": "Venezuela",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "tennis",
+    "league": "wta",
+    "event_id": "espn:tennis:wta:187604",
+    "start_time": "2026-12-18T10:35Z",
+    "home_name": "Lisa Pigato",
+    "away_name": "Greet Minnen",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "espn",
+    "source_league_id": "tennis/wta",
+    "source_league_name": "WTA",
+    "home_team_id": "",
+    "away_team_id": "",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151762513",
+    "start_time": "2026-12-18T11:11:05+00:00",
+    "home_name": "Greece",
+    "away_name": "Mongolia",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151752539",
+    "start_time": "2026-12-18T11:05:03+00:00",
+    "home_name": "Kazakhstan",
+    "away_name": "Belarus",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151745569",
+    "start_time": "2026-12-18T11:03:03+00:00",
+    "home_name": "Zero Tenacity",
+    "away_name": "7Hope eSports",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151659986",
+    "start_time": "2026-12-18T10:03:44+00:00",
+    "home_name": "Mongolia",
+    "away_name": "Greece",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151655182",
+    "start_time": "2026-12-18T10:00:56+00:00",
+    "home_name": "Kazakhstan",
+    "away_name": "Belarus",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151581134",
+    "start_time": "2026-12-18T09:00:55+00:00",
+    "home_name": "Legends Gaming",
+    "away_name": "4Pirates",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151563511",
+    "start_time": "2026-12-18T08:43:34+00:00",
+    "home_name": "Argentina",
+    "away_name": "Indonesia",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151531481",
+    "start_time": "2026-12-18T08:16:23+00:00",
+    "home_name": "North Macedonia",
+    "away_name": "New Zealand",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151512004",
+    "start_time": "2026-12-18T08:03:01+00:00",
+    "home_name": "Legends Gaming",
+    "away_name": "4Pirates",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151480263",
+    "start_time": "2026-12-18T07:33:38+00:00",
+    "home_name": "Argentina",
+    "away_name": "Indonesia",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151454359",
+    "start_time": "2026-12-18T07:10:33+00:00",
+    "home_name": "New Zealand",
+    "away_name": "North Macedonia",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151371550",
+    "start_time": "2026-12-18T05:46:04+00:00",
+    "home_name": "Belarus",
+    "away_name": "New Zealand",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151357353",
+    "start_time": "2026-12-18T05:33:33+00:00",
+    "home_name": "South Africa",
+    "away_name": "Greece",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9151352404",
+    "start_time": "2026-12-18T05:30:04+00:00",
+    "home_name": "New Zealand",
+    "away_name": "Argentina",
     "home_score": 1,
     "away_score": 0,
     "status": "final",
