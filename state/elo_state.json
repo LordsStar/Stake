@@ -9631,8 +9631,8 @@
         "games": 56
       },
       "huligani": {
-        "elo": 1489.9029584036132,
-        "games": 107
+        "elo": 1512.0118321272273,
+        "games": 109
       },
       "gamerlegion": {
         "elo": 1559.286918290229,
@@ -9683,8 +9683,8 @@
         "games": 114
       },
       "team lynx": {
-        "elo": 1538.0920041215486,
-        "games": 101
+        "elo": 1515.9831303979345,
+        "games": 103
       },
       "klim sani4": {
         "elo": 1593.657312047994,
@@ -9843,8 +9843,8 @@
         "games": 40
       },
       "yellow submarine": {
-        "elo": 1615.7131001722967,
-        "games": 95
+        "elo": 1620.5420816871635,
+        "games": 96
       },
       "execration": {
         "elo": 1507.7805254230143,
@@ -10087,12 +10087,12 @@
         "games": 18
       },
       "recrent club": {
-        "elo": 1456.1521432772513,
-        "games": 7
+        "elo": 1459.4219019635586,
+        "games": 9
       },
       "daxak club": {
-        "elo": 1560.2440007988037,
-        "games": 9
+        "elo": 1548.4986965924554,
+        "games": 10
       },
       "ybn club": {
         "elo": 1466.1178653268737,
@@ -10119,8 +10119,8 @@
         "games": 3
       },
       "cooman club": {
-        "elo": 1498.9787221792521,
-        "games": 4
+        "elo": 1510.7240263856004,
+        "games": 5
       },
       "interactive philippines": {
         "elo": 1431.44331136446,
@@ -10139,8 +10139,8 @@
         "games": 7
       },
       "stariy bog club": {
-        "elo": 1504.8967200895192,
-        "games": 10
+        "elo": 1501.626961403212,
+        "games": 12
       },
       "dawn bulls": {
         "elo": 1524.5799851525337,
@@ -10215,8 +10215,8 @@
         "games": 18
       },
       "cyberhero": {
-        "elo": 1554.5494380362782,
-        "games": 115
+        "elo": 1569.5960998106939,
+        "games": 117
       },
       "blasterbl": {
         "elo": 1535.9813771872848,
@@ -10579,32 +10579,32 @@
         "games": 16
       },
       "v": {
-        "elo": 1474.363605360453,
-        "games": 19
+        "elo": 1459.3169435860373,
+        "games": 21
       },
       "red john": {
         "elo": 1448.1320913496663,
         "games": 12
       },
       "legends gaming": {
-        "elo": 1505.711682290218,
-        "games": 22
+        "elo": 1505.3763807384116,
+        "games": 25
       },
       "modus": {
-        "elo": 1621.899878833621,
-        "games": 27
+        "elo": 1622.2351803854276,
+        "games": 30
       },
       "4pirates": {
         "elo": 1503.7665603893865,
         "games": 14
       },
       "lvl up": {
-        "elo": 1427.7989919405031,
-        "games": 8
+        "elo": 1412.3796549353779,
+        "games": 10
       },
       "7hope esports": {
-        "elo": 1416.8494223419632,
-        "games": 18
+        "elo": 1412.0204408270963,
+        "games": 19
       },
       "mongolia": {
         "elo": 1556.9103721754511,
@@ -10655,8 +10655,8 @@
         "games": 7
       },
       "monaspa": {
-        "elo": 1500.9257841142246,
-        "games": 14
+        "elo": 1516.3451211193499,
+        "games": 16
       },
       "torontotokyo team": {
         "elo": 1494.1711226899981,
@@ -47072,78 +47072,6 @@
     "dota-2:all": [
       {
         "kind": "binary",
-        "p": 0.49135590939630475,
-        "y": 0.0,
-        "match_id": "opendota:9047023606"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4803906654483631,
-        "y": 1.0,
-        "match_id": "opendota:9047066644"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5368626650147771,
-        "y": 0.0,
-        "match_id": "opendota:9047073684"
-      },
-      {
-        "kind": "binary",
-        "p": 0.49397491913653185,
-        "y": 0.0,
-        "match_id": "opendota:9047104877"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5243285025433582,
-        "y": 0.0,
-        "match_id": "opendota:9047126880"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4579171810232784,
-        "y": 1.0,
-        "match_id": "opendota:9047166980"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5022593381978296,
-        "y": 0.0,
-        "match_id": "opendota:9047167446"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4941652191735466,
-        "y": 0.0,
-        "match_id": "opendota:9047186347"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5109760539354049,
-        "y": 0.0,
-        "match_id": "opendota:9047220381"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5266278015616427,
-        "y": 1.0,
-        "match_id": "opendota:9047247493"
-      },
-      {
-        "kind": "binary",
-        "p": 0.7054648415862708,
-        "y": 1.0,
-        "match_id": "opendota:9047262938"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4345667672092573,
-        "y": 0.0,
-        "match_id": "opendota:9047274094"
-      },
-      {
-        "kind": "binary",
         "p": 0.7193576912408259,
         "y": 0.0,
         "match_id": "opendota:9047324044"
@@ -53069,6 +52997,78 @@
         "p": 0.719315291761055,
         "y": 1.0,
         "match_id": "opendota:9158357870"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6037109498421,
+        "y": 1.0,
+        "match_id": "opendota:9158870114"
+      },
+      {
+        "kind": "binary",
+        "p": 0.37467780009836715,
+        "y": 0.0,
+        "match_id": "opendota:9158933979"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3866094684521949,
+        "y": 0.0,
+        "match_id": "opendota:9159010891"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3387581956184761,
+        "y": 0.0,
+        "match_id": "opendota:9159079934"
+      },
+      {
+        "kind": "binary",
+        "p": 0.36572362026859007,
+        "y": 0.0,
+        "match_id": "opendota:9159122977"
+      },
+      {
+        "kind": "binary",
+        "p": 0.321511333474685,
+        "y": 1.0,
+        "match_id": "opendota:9159197929"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5689083032065566,
+        "y": 0.0,
+        "match_id": "opendota:9159320752"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3564955484971635,
+        "y": 0.0,
+        "match_id": "opendota:9159328432"
+      },
+      {
+        "kind": "binary",
+        "p": 0.430307581473914,
+        "y": 0.0,
+        "match_id": "opendota:9159380217"
+      },
+      {
+        "kind": "binary",
+        "p": 0.24144907574334395,
+        "y": 0.0,
+        "match_id": "opendota:9159526716"
+      },
+      {
+        "kind": "binary",
+        "p": 0.46346461702585756,
+        "y": 1.0,
+        "match_id": "opendota:9159534498"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5937955157892839,
+        "y": 0.0,
+        "match_id": "opendota:9159580030"
       }
     ],
     "cricket:all": [
@@ -76404,7 +76404,20 @@
       "opendota:9158249253",
       "opendota:9158257771",
       "opendota:9158302005",
-      "opendota:9158357870"
+      "opendota:9158357870",
+      "opendota:9158870114",
+      "opendota:9158933979",
+      "opendota:9159010891",
+      "opendota:9159079934",
+      "opendota:9159122977",
+      "opendota:9159197929",
+      "opendota:9159320752",
+      "opendota:9159328432",
+      "opendota:9159375387",
+      "opendota:9159380217",
+      "opendota:9159526716",
+      "opendota:9159534498",
+      "opendota:9159580030"
     ]
   },
   "draw_stats": {
@@ -76449,7 +76462,7 @@
       "draws": 0
     },
     "dota-2:all": {
-      "total": 2208,
+      "total": 2221,
       "draws": 0
     }
   },
@@ -76473,7 +76486,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "cfb2cd7b62b55984cfc5ab0dc9151a0e90700fa6d4c65b12c37c3068a5f0affc",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.14104534593620222,
       "last_brier": 0.21205443022200035,
@@ -76486,7 +76499,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "481867334898775bdddce1633bab8228c3d3216caa282fc5095f5f27fef66a42",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.013855301389265162,
       "last_brier": 0.2461417167732401,
@@ -76499,7 +76512,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "ceabb5c5a331f2a3e0ff25812362e804486dd22ce9bc969e1cad832f7a376922",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.04449912313236082,
       "last_brier": 0.23877966912922274,
@@ -76589,11 +76602,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "a456ee5415f892114fe8b2260ab632c46846796667c2941b1fc5b4bd35bdd976",
+      "last_evidence_fingerprint": "4fa3ab890263dfb9f5f231fa068601871c6a3be427993b99cdd6e0355a8be83f",
       "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.0852305903700904,
-      "last_brier": 0.22786905993881093,
+      "last_skill": 0.09534267421430342,
+      "last_brier": 0.2239026881319602,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     }
