@@ -340024,5 +340024,57 @@
     "away_team_id": "37",
     "sport": "ice-hockey",
     "league": "nhl"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9172712617",
+    "start_time": "2026-12-27T12:09:52+00:00",
+    "home_name": "Zero Tenacity",
+    "away_name": "MODUS",
+    "home_score": 1,
+    "away_score": 0,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9172545739",
+    "start_time": "2026-12-27T11:02:07+00:00",
+    "home_name": "Zero Tenacity",
+    "away_name": "MODUS",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9172329068",
+    "start_time": "2026-12-27T08:59:35+00:00",
+    "home_name": "Legends Gaming",
+    "away_name": "Yellow Submarine",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
+  },
+  {
+    "sport": "dota-2",
+    "league": "professional",
+    "event_id": "opendota:9172224726",
+    "start_time": "2026-12-27T08:02:44+00:00",
+    "home_name": "Legends Gaming",
+    "away_name": "Yellow Submarine",
+    "home_score": 0,
+    "away_score": 1,
+    "status": "final",
+    "source": "opendota",
+    "score_encoding": "winner_indicator"
   }
 ]

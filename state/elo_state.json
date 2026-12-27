@@ -9843,8 +9843,8 @@
         "games": 40
       },
       "yellow submarine": {
-        "elo": 1667.163034379703,
-        "games": 119
+        "elo": 1678.14114772262,
+        "games": 121
       },
       "execration": {
         "elo": 1507.7805254230143,
@@ -10059,8 +10059,8 @@
         "games": 2
       },
       "zero tenacity": {
-        "elo": 1607.9148855055198,
-        "games": 111
+        "elo": 1607.543311510181,
+        "games": 113
       },
       "yangon galacticos": {
         "elo": 1480.9761793408925,
@@ -10587,12 +10587,12 @@
         "games": 12
       },
       "legends gaming": {
-        "elo": 1503.8607146165598,
-        "games": 33
+        "elo": 1492.8826012736429,
+        "games": 35
       },
       "modus": {
-        "elo": 1590.9659140625147,
-        "games": 45
+        "elo": 1591.3374880578535,
+        "games": 47
       },
       "4pirates": {
         "elo": 1481.617450239716,
@@ -47140,30 +47140,6 @@
     "dota-2:all": [
       {
         "kind": "binary",
-        "p": 0.5693706392538168,
-        "y": 1.0,
-        "match_id": "opendota:9056429802"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6156040226222933,
-        "y": 0.0,
-        "match_id": "opendota:9056536159"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4396539650951325,
-        "y": 1.0,
-        "match_id": "opendota:9056618744"
-      },
-      {
-        "kind": "binary",
-        "p": 0.30372955583231803,
-        "y": 1.0,
-        "match_id": "opendota:9056685103"
-      },
-      {
-        "kind": "binary",
         "p": 0.4716449320109726,
         "y": 1.0,
         "match_id": "opendota:9056794318"
@@ -53137,6 +53113,30 @@
         "p": 0.5239024481762935,
         "y": 1.0,
         "match_id": "opendota:9171044881"
+      },
+      {
+        "kind": "binary",
+        "p": 0.2808915118672529,
+        "y": 0.0,
+        "match_id": "opendota:9172224726"
+      },
+      {
+        "kind": "binary",
+        "p": 0.2680141552785944,
+        "y": 0.0,
+        "match_id": "opendota:9172329068"
+      },
+      {
+        "kind": "binary",
+        "p": 0.524372200134163,
+        "y": 0.0,
+        "match_id": "opendota:9172545739"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4942064996327782,
+        "y": 1.0,
+        "match_id": "opendota:9172712617"
       }
     ],
     "cricket:all": [
@@ -76767,7 +76767,11 @@
       "opendota:9170885660",
       "opendota:9170966873",
       "opendota:9171011710",
-      "opendota:9171044881"
+      "opendota:9171044881",
+      "opendota:9172224726",
+      "opendota:9172329068",
+      "opendota:9172545739",
+      "opendota:9172712617"
     ]
   },
   "draw_stats": {
@@ -76812,7 +76816,7 @@
       "draws": 0
     },
     "dota-2:all": {
-      "total": 2371,
+      "total": 2375,
       "draws": 0
     }
   },
@@ -76836,7 +76840,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "5d97e7e4534bbf97a5cc5c6bdab122f27fb0249f890046eaff9b76551293caef",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.12991679213954532,
       "last_brier": 0.21514982522369405,
@@ -76849,7 +76853,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "2aac51d30a6b134ccf9698af114dc74c6038f434158e2cfe4385dd8354deb201",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": -0.0081369813404919,
       "last_brier": 0.2516309905425875,
@@ -76862,7 +76866,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "2d9592257eadf641175d8a4aad3f6ae221b793c4a09a8330d3d2cc17d94f3855",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.056400764774345746,
       "last_brier": 0.23439005003005234,
@@ -76952,11 +76956,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "28a45e2caf5bbbb314427abf9cadd0d75a21081bb8f646c67f1e96366f93d333",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "759d1f9af28cb835dd80627cb45274f6d053b48ee480c05d5db3ac1041693d8e",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.071780995522996,
-      "last_brier": 0.22924688863070863,
+      "last_skill": 0.07541674707076884,
+      "last_brier": 0.227817313521763,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     }
