@@ -1,72 +1,6 @@
 {
   "schema_version": 6,
   "ratings": {
-    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": {
-      "north melbourne football club": {
-        "elo": 1519.4249887221547,
-        "games": 2
-      },
-      "adelaide football club": {
-        "elo": 1480.0,
-        "games": 2
-      },
-      "richmond football club": {
-        "elo": 1519.4249887221547,
-        "games": 2
-      },
-      "fremantle football club": {
-        "elo": 1481.1500225556906,
-        "games": 4
-      },
-      "hawthorn football club": {
-        "elo": 1500.0,
-        "games": 2
-      },
-      "brisbane bears": {
-        "elo": 1500.0,
-        "games": 2
-      },
-      "geelong football club": {
-        "elo": 1510.0,
-        "games": 1
-      },
-      "melbourne football club": {
-        "elo": 1480.5750112778453,
-        "games": 2
-      },
-      "fitzroy": {
-        "elo": 1480.0,
-        "games": 4
-      },
-      "essendon football club": {
-        "elo": 1519.4249887221547,
-        "games": 2
-      },
-      "carlton football club": {
-        "elo": 1519.4249887221547,
-        "games": 2
-      },
-      "collingwood football club": {
-        "elo": 1480.5750112778453,
-        "games": 2
-      },
-      "western bulldogs": {
-        "elo": 1520.0,
-        "games": 2
-      },
-      "sydney swans": {
-        "elo": 1490.0,
-        "games": 1
-      },
-      "west coast eagles": {
-        "elo": 1519.4249887221547,
-        "games": 2
-      },
-      "st kilda football club": {
-        "elo": 1480.5750112778453,
-        "games": 2
-      }
-    },
     "american-football:nfl": {
       "san francisco 49ers": {
         "elo": 1620.7184607435977,
@@ -53961,25 +53895,6 @@
     ]
   },
   "processed": {
-    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": [
-      "thesportsdb:2059486",
-      "thesportsdb:2059487",
-      "thesportsdb:2059488",
-      "thesportsdb:2059489",
-      "thesportsdb:2059490",
-      "thesportsdb:2059492",
-      "thesportsdb:2059493",
-      "thesportsdb:2059491",
-      "thesportsdb:2059494",
-      "thesportsdb:2059495",
-      "thesportsdb:2059496",
-      "thesportsdb:2059497",
-      "thesportsdb:2059498",
-      "thesportsdb:2059499",
-      "thesportsdb:2059500",
-      "thesportsdb:2032053",
-      "thesportsdb:2032054"
-    ],
     "american-football:nfl": [
       "espn:401671696",
       "espn:401671807",
@@ -77007,10 +76922,6 @@
     ]
   },
   "draw_stats": {
-    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": {
-      "total": 17,
-      "draws": 0
-    },
     "american-football:nfl": {
       "total": 895,
       "draws": 8
@@ -77089,7 +77000,7 @@
       "pass_streak": 1,
       "fail_streak": 0,
       "last_evidence_fingerprint": "b7316a4681de8b499ac20cbd223dcbea1881e088cf9082bf4a0d3fd027cdbd65",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.05560291610014323,
       "last_brier": 0.23600483126657398,
@@ -77102,7 +77013,7 @@
       "pass_streak": 0,
       "fail_streak": 0,
       "last_evidence_fingerprint": "185b5ddbf505291401cc3451e8ec86d8f0c4902c29f793adc627b6160ee984bd",
-      "evidence_changed": true,
+      "evidence_changed": false,
       "migration_baseline": false,
       "last_skill": 0.03582827417291712,
       "last_brier": 0.23863250214220333,
@@ -77199,19 +77110,6 @@
       "last_brier": 0.22698313983836887,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
-    },
-    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": {
-      "policy_version": 2,
-      "active": false,
-      "pass_streak": 0,
-      "fail_streak": 0,
-      "last_evidence_fingerprint": null,
-      "evidence_changed": false,
-      "migration_baseline": true,
-      "last_skill": null,
-      "last_brier": null,
-      "evidence_samples": 0,
-      "evidence_total_samples": 0
     }
   }
 }
