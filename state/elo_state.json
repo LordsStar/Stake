@@ -1,6 +1,72 @@
 {
   "schema_version": 6,
   "ratings": {
+    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": {
+      "north melbourne football club": {
+        "elo": 1519.4249887221547,
+        "games": 2
+      },
+      "adelaide football club": {
+        "elo": 1480.0,
+        "games": 2
+      },
+      "richmond football club": {
+        "elo": 1519.4249887221547,
+        "games": 2
+      },
+      "fremantle football club": {
+        "elo": 1481.1500225556906,
+        "games": 4
+      },
+      "hawthorn football club": {
+        "elo": 1500.0,
+        "games": 2
+      },
+      "brisbane bears": {
+        "elo": 1500.0,
+        "games": 2
+      },
+      "geelong football club": {
+        "elo": 1510.0,
+        "games": 1
+      },
+      "melbourne football club": {
+        "elo": 1480.5750112778453,
+        "games": 2
+      },
+      "fitzroy": {
+        "elo": 1480.0,
+        "games": 4
+      },
+      "essendon football club": {
+        "elo": 1519.4249887221547,
+        "games": 2
+      },
+      "carlton football club": {
+        "elo": 1519.4249887221547,
+        "games": 2
+      },
+      "collingwood football club": {
+        "elo": 1480.5750112778453,
+        "games": 2
+      },
+      "western bulldogs": {
+        "elo": 1520.0,
+        "games": 2
+      },
+      "sydney swans": {
+        "elo": 1490.0,
+        "games": 1
+      },
+      "west coast eagles": {
+        "elo": 1519.4249887221547,
+        "games": 2
+      },
+      "st kilda football club": {
+        "elo": 1480.5750112778453,
+        "games": 2
+      }
+    },
     "american-football:nfl": {
       "san francisco 49ers": {
         "elo": 1620.7184607435977,
@@ -19,8 +85,8 @@
         "games": 59
       },
       "baltimore ravens": {
-        "elo": 1511.2661790817413,
-        "games": 56
+        "elo": 1503.481964391505,
+        "games": 57
       },
       "las vegas raiders": {
         "elo": 1379.3258725890585,
@@ -111,8 +177,8 @@
         "games": 57
       },
       "cincinnati bengals": {
-        "elo": 1539.5488135263486,
-        "games": 54
+        "elo": 1547.3330282165848,
+        "games": 55
       },
       "houston texans": {
         "elo": 1502.6026779579574,
@@ -141,84 +207,84 @@
     },
     "basketball:nba": {
       "oklahoma city thunder": {
-        "elo": 1606.8866471779124,
-        "games": 144
+        "elo": 1613.4508356550427,
+        "games": 145
       },
       "indiana pacers": {
-        "elo": 1422.249845438653,
-        "games": 126
+        "elo": 1413.9720913127585,
+        "games": 127
       },
       "new york knicks": {
-        "elo": 1565.3746381027354,
-        "games": 145
+        "elo": 1555.416465349532,
+        "games": 146
       },
       "philadelphia 76ers": {
         "elo": 1567.5026082666839,
         "games": 136
       },
       "new orleans pelicans": {
-        "elo": 1323.6324280559938,
-        "games": 125
+        "elo": 1319.8492230276856,
+        "games": 126
       },
       "melbourne united": {
         "elo": 1491.7099735734362,
         "games": 1
       },
       "los angeles lakers": {
-        "elo": 1636.4744871525825,
-        "games": 136
+        "elo": 1640.2576921808907,
+        "games": 137
       },
       "phoenix suns": {
-        "elo": 1506.8278739758111,
-        "games": 130
+        "elo": 1516.7860467290145,
+        "games": 131
       },
       "brooklyn nets": {
-        "elo": 1384.8769377763192,
-        "games": 123
+        "elo": 1393.1465891630035,
+        "games": 124
       },
       "hapoel jerusalem": {
         "elo": 1491.7099735734362,
         "games": 1
       },
       "miami heat": {
-        "elo": 1542.4535029726342,
-        "games": 127
+        "elo": 1535.8893144955039,
+        "games": 128
       },
       "orlando magic": {
-        "elo": 1542.6891670623233,
-        "games": 131
+        "elo": 1550.9669211882178,
+        "games": 132
       },
       "denver nuggets": {
-        "elo": 1581.3365462427016,
-        "games": 129
+        "elo": 1592.975678852496,
+        "games": 130
       },
       "minnesota timberwolves": {
-        "elo": 1578.8042586761032,
-        "games": 140
+        "elo": 1567.1651260663089,
+        "games": 141
       },
       "melbourne pnx": {
         "elo": 1491.9406180257274,
         "games": 1
       },
       "charlotte hornets": {
-        "elo": 1516.7261091516775,
-        "games": 125
+        "elo": 1510.2316375401713,
+        "games": 126
       },
       "golden state warriors": {
         "elo": 1474.2275357831961,
         "games": 129
       },
       "milwaukee bucks": {
-        "elo": 1317.7274291881427,
-        "games": 125
+        "elo": 1315.101748591113,
+        "games": 126
       },
       "houston rockets": {
         "elo": 1595.399732740836,
         "games": 128
       },
       "atlanta hawks": {
-        "elo": 1585.9937917012248,
-        "games": 129
+        "elo": 1588.6194722982545,
+        "games": 130
       },
       "memphis grizzlies": {
         "elo": 1489.608828626069,
@@ -229,8 +295,8 @@
         "games": 137
       },
       "san antonio spurs": {
-        "elo": 1703.9132121009652,
-        "games": 152
+        "elo": 1710.4076837124715,
+        "games": 153
       },
       "guangzhou loong lions": {
         "elo": 1475.5852097888696,
@@ -245,8 +311,8 @@
         "games": 133
       },
       "cleveland cavaliers": {
-        "elo": 1514.5892877032413,
-        "games": 140
+        "elo": 1519.4905295247695,
+        "games": 141
       },
       "chicago bulls": {
         "elo": 1434.4221182042145,
@@ -265,12 +331,12 @@
         "games": 129
       },
       "sacramento kings": {
-        "elo": 1264.1474509202365,
-        "games": 122
+        "elo": 1255.8777995335522,
+        "games": 123
       },
       "la clippers": {
-        "elo": 1379.135248145139,
-        "games": 122
+        "elo": 1374.2340063236109,
+        "games": 123
       },
       "washington wizards": {
         "elo": 1352.4460607820604,
@@ -303,48 +369,48 @@
         "games": 143
       },
       "dallas stars": {
-        "elo": 1559.109923739816,
-        "games": 136
+        "elo": 1546.810946556434,
+        "games": 137
       },
       "st louis blues": {
-        "elo": 1519.592228809578,
-        "games": 133
+        "elo": 1530.012787992084,
+        "games": 134
       },
       "new jersey devils": {
         "elo": 1565.1346624410032,
         "games": 134
       },
       "new york rangers": {
-        "elo": 1502.7816894595705,
-        "games": 132
+        "elo": 1515.0806666429526,
+        "games": 133
       },
       "nashville predators": {
         "elo": 1514.02314611579,
         "games": 132
       },
       "ottawa senators": {
-        "elo": 1543.7435878242495,
-        "games": 137
+        "elo": 1550.6980392725536,
+        "games": 138
       },
       "toronto maple leafs": {
         "elo": 1367.4387701994551,
         "games": 134
       },
       "columbus blue jackets": {
-        "elo": 1522.731737768932,
-        "games": 132
+        "elo": 1513.709677795797,
+        "games": 133
       },
       "boston bruins": {
         "elo": 1506.2339479658995,
         "games": 138
       },
       "washington capitals": {
-        "elo": 1581.81779544108,
-        "games": 129
+        "elo": 1590.839855414215,
+        "games": 130
       },
       "winnipeg jets": {
-        "elo": 1495.2030217890938,
-        "games": 133
+        "elo": 1483.8010708781228,
+        "games": 134
       },
       "minnesota wild": {
         "elo": 1537.5066752736193,
@@ -367,24 +433,24 @@
         "games": 144
       },
       "utah mammoth": {
-        "elo": 1505.8663102028072,
-        "games": 140
+        "elo": 1517.1071315791455,
+        "games": 141
       },
       "colorado avalanche": {
-        "elo": 1574.200175710981,
-        "games": 143
+        "elo": 1562.9593543346427,
+        "games": 144
       },
       "san jose sharks": {
         "elo": 1491.9734973538461,
         "games": 135
       },
       "vegas golden knights": {
-        "elo": 1509.2125751310446,
-        "games": 156
+        "elo": 1498.7920159485386,
+        "games": 157
       },
       "calgary flames": {
-        "elo": 1421.1713231566503,
-        "games": 134
+        "elo": 1432.5732740676212,
+        "games": 135
       },
       "seattle kraken": {
         "elo": 1410.5418207126443,
@@ -399,24 +465,24 @@
         "games": 145
       },
       "montreal canadiens": {
-        "elo": 1528.4632867534388,
-        "games": 153
+        "elo": 1538.1784100764296,
+        "games": 154
       },
       "pittsburgh penguins": {
-        "elo": 1459.4638014420161,
-        "games": 138
+        "elo": 1452.509349993712,
+        "games": 139
       },
       "carolina hurricanes": {
-        "elo": 1703.922634280774,
-        "games": 150
+        "elo": 1707.7636908541726,
+        "games": 151
       },
       "tampa bay lightning": {
-        "elo": 1493.5629784765665,
-        "games": 140
+        "elo": 1483.8478551535757,
+        "games": 141
       },
       "detroit red wings": {
-        "elo": 1429.337731601765,
-        "games": 134
+        "elo": 1425.4966750283663,
+        "games": 135
       },
       "chicago blackhawks": {
         "elo": 1409.15753240717,
@@ -555,8 +621,8 @@
     },
     "tennis:atp": {
       "anastasia zakharova": {
-        "elo": 1508.0733916481406,
-        "games": 22
+        "elo": 1497.8410625722138,
+        "games": 23
       },
       "caroline dolehide": {
         "elo": 1454.0447103480099,
@@ -591,8 +657,8 @@
         "games": 12
       },
       "maddison inglis": {
-        "elo": 1476.9002516996873,
-        "games": 9
+        "elo": 1467.835973258248,
+        "games": 10
       },
       "elizabeth mandlik": {
         "elo": 1451.3162755575133,
@@ -611,8 +677,8 @@
         "games": 7
       },
       "maria timofeeva": {
-        "elo": 1525.9604048419856,
-        "games": 13
+        "elo": 1535.2992790905541,
+        "games": 14
       },
       "suzan lamens": {
         "elo": 1470.3734142507146,
@@ -651,12 +717,12 @@
         "games": 25
       },
       "kayla day": {
-        "elo": 1530.1692582435003,
-        "games": 16
+        "elo": 1539.0470048805903,
+        "games": 17
       },
       "aliaksandra sasnovich": {
-        "elo": 1509.5059340576483,
-        "games": 19
+        "elo": 1518.5702124990876,
+        "games": 20
       },
       "mary stoiana": {
         "elo": 1512.9661914848627,
@@ -871,8 +937,8 @@
         "games": 25
       },
       "storm hunter": {
-        "elo": 1542.974082775085,
-        "games": 17
+        "elo": 1530.5091878710027,
+        "games": 18
       },
       "vitaliy sachko": {
         "elo": 1490.3123311374084,
@@ -1135,8 +1201,8 @@
         "games": 16
       },
       "zhang shuai": {
-        "elo": 1455.5343599158473,
-        "games": 14
+        "elo": 1467.9992548199295,
+        "games": 15
       },
       "marie bouzkova": {
         "elo": 1527.27252039324,
@@ -1619,8 +1685,8 @@
         "games": 4
       },
       "rebecca sramkova": {
-        "elo": 1496.0927848965127,
-        "games": 20
+        "elo": 1507.5304917839887,
+        "games": 21
       },
       "benjamin willwerth": {
         "elo": 1489.71225631668,
@@ -1999,8 +2065,8 @@
         "games": 9
       },
       "katarzyna kawa": {
-        "elo": 1483.416489610675,
-        "games": 12
+        "elo": 1474.4624763149106,
+        "games": 13
       },
       "alina charaeva": {
         "elo": 1523.3227734457532,
@@ -2075,8 +2141,8 @@
         "games": 2
       },
       "teodora kostovic": {
-        "elo": 1502.9569894337756,
-        "games": 8
+        "elo": 1493.618115185207,
+        "games": 9
       },
       "ksenia efremova": {
         "elo": 1492.0434315047587,
@@ -2127,8 +2193,8 @@
         "games": 11
       },
       "oleksandra oliynykova": {
-        "elo": 1462.998334229842,
-        "games": 15
+        "elo": 1454.0593195382658,
+        "games": 16
       },
       "karolina pliskova": {
         "elo": 1531.8678643388992,
@@ -2191,8 +2257,8 @@
         "games": 1
       },
       "jil teichmann": {
-        "elo": 1519.8912020945713,
-        "games": 8
+        "elo": 1528.8452153903356,
+        "games": 9
       },
       "pierluigi basile": {
         "elo": 1462.258521232246,
@@ -2203,8 +2269,8 @@
         "games": 15
       },
       "lucia bronzetti": {
-        "elo": 1496.6261804642738,
-        "games": 8
+        "elo": 1506.4419114547445,
+        "games": 9
       },
       "jennifer ruggeri": {
         "elo": 1480.535403307444,
@@ -2383,8 +2449,8 @@
         "games": 2
       },
       "elizara yaneva": {
-        "elo": 1480.2725304682365,
-        "games": 4
+        "elo": 1490.8397232730522,
+        "games": 5
       },
       "max houkes": {
         "elo": 1470.102067295206,
@@ -2447,8 +2513,8 @@
         "games": 6
       },
       "noma noha akugue": {
-        "elo": 1479.3213682408339,
-        "games": 6
+        "elo": 1489.6212044766542,
+        "games": 7
       },
       "tatiana prozorova": {
         "elo": 1480.8627751808997,
@@ -2779,8 +2845,8 @@
         "games": 3
       },
       "tahlia kokkinis": {
-        "elo": 1490.2232945752755,
-        "games": 1
+        "elo": 1480.4075635848048,
+        "games": 2
       },
       "luka pavlovic": {
         "elo": 1485.8471554573478,
@@ -2803,8 +2869,8 @@
         "games": 8
       },
       "polina kudermetova": {
-        "elo": 1546.3923336230423,
-        "games": 18
+        "elo": 1534.9546267355663,
+        "games": 19
       },
       "anouk koevermans": {
         "elo": 1493.9137517491533,
@@ -3543,8 +3609,8 @@
         "games": 1
       },
       "jodie burrage": {
-        "elo": 1491.0132432391422,
-        "games": 3
+        "elo": 1482.1354966020522,
+        "games": 4
       },
       "kristina penickova": {
         "elo": 1498.4281228015823,
@@ -3571,8 +3637,8 @@
         "games": 1
       },
       "kristina liutova": {
-        "elo": 1518.3790270252355,
-        "games": 4
+        "elo": 1507.8505289804598,
+        "games": 5
       },
       "darya astakhova": {
         "elo": 1488.9592955919672,
@@ -3587,8 +3653,8 @@
         "games": 1
       },
       "anastasiia sobolieva": {
-        "elo": 1489.7418695434487,
-        "games": 1
+        "elo": 1479.4420333076284,
+        "games": 2
       },
       "jack secord": {
         "elo": 1489.9939347553084,
@@ -3853,12 +3919,28 @@
       "leo borg": {
         "elo": 1491.0025213181475,
         "games": 1
+      },
+      "lizette cabrera": {
+        "elo": 1510.5284980447757,
+        "games": 1
+      },
+      "irina camelia begu crivoi": {
+        "elo": 1510.2323290759268,
+        "games": 1
+      },
+      "olivia gadecki": {
+        "elo": 1508.9390146915762,
+        "games": 1
+      },
+      "mia wan": {
+        "elo": 1489.4328071951843,
+        "games": 1
       }
     },
     "tennis:wta": {
       "anastasia zakharova": {
-        "elo": 1496.7077308961684,
-        "games": 54
+        "elo": 1486.8024871820453,
+        "games": 55
       },
       "caroline dolehide": {
         "elo": 1454.7165119229678,
@@ -3893,8 +3975,8 @@
         "games": 20
       },
       "maddison inglis": {
-        "elo": 1487.1953965641078,
-        "games": 24
+        "elo": 1479.760220261503,
+        "games": 25
       },
       "elizabeth mandlik": {
         "elo": 1494.3245156764308,
@@ -3913,8 +3995,8 @@
         "games": 32
       },
       "maria timofeeva": {
-        "elo": 1605.3974260021855,
-        "games": 45
+        "elo": 1613.388803208266,
+        "games": 46
       },
       "suzan lamens": {
         "elo": 1460.5239173856376,
@@ -3953,12 +4035,12 @@
         "games": 49
       },
       "kayla day": {
-        "elo": 1513.0845250718808,
-        "games": 31
+        "elo": 1521.6657933330275,
+        "games": 32
       },
       "aliaksandra sasnovich": {
-        "elo": 1578.3414478599555,
-        "games": 50
+        "elo": 1585.7766241625602,
+        "games": 51
       },
       "mary stoiana": {
         "elo": 1564.4677835266948,
@@ -4173,8 +4255,8 @@
         "games": 60
       },
       "storm hunter": {
-        "elo": 1524.0846266406927,
-        "games": 26
+        "elo": 1513.3836967149934,
+        "games": 27
       },
       "vitaliy sachko": {
         "elo": 1480.4951848598166,
@@ -4437,8 +4519,8 @@
         "games": 36
       },
       "zhang shuai": {
-        "elo": 1499.69182675441,
-        "games": 44
+        "elo": 1510.3927566801092,
+        "games": 45
       },
       "marie bouzkova": {
         "elo": 1594.518419452142,
@@ -4961,8 +5043,8 @@
         "games": 15
       },
       "katarzyna kawa": {
-        "elo": 1525.0487912290062,
-        "games": 42
+        "elo": 1515.3000979414937,
+        "games": 43
       },
       "despina papamichail": {
         "elo": 1417.4867734322102,
@@ -4997,8 +5079,8 @@
         "games": 27
       },
       "teodora kostovic": {
-        "elo": 1534.6487969071047,
-        "games": 37
+        "elo": 1526.6574197010243,
+        "games": 38
       },
       "moyuka uchijima": {
         "elo": 1469.7017672430277,
@@ -5013,8 +5095,8 @@
         "games": 35
       },
       "polina kudermetova": {
-        "elo": 1576.1373982930606,
-        "games": 53
+        "elo": 1564.710142185087,
+        "games": 54
       },
       "guiomar maristany zuleta de reales": {
         "elo": 1591.9810654910284,
@@ -5053,8 +5135,8 @@
         "games": 43
       },
       "lucia bronzetti": {
-        "elo": 1532.6676494315027,
-        "games": 51
+        "elo": 1541.435751062578,
+        "games": 52
       },
       "nuria brancaccio": {
         "elo": 1456.2374279285007,
@@ -5089,8 +5171,8 @@
         "games": 23
       },
       "rebecca sramkova": {
-        "elo": 1526.2085537341968,
-        "games": 33
+        "elo": 1537.6358098421704,
+        "games": 34
       },
       "benjamin willwerth": {
         "elo": 1489.71225631668,
@@ -5189,8 +5271,8 @@
         "games": 2
       },
       "noma noha akugue": {
-        "elo": 1551.565898751928,
-        "games": 46
+        "elo": 1560.496888822708,
+        "games": 47
       },
       "min liu": {
         "elo": 1471.0467975502802,
@@ -5413,8 +5495,8 @@
         "games": 35
       },
       "oleksandra oliynykova": {
-        "elo": 1502.53619570171,
-        "games": 35
+        "elo": 1492.4631994180809,
+        "games": 36
       },
       "hanne vandewinkel": {
         "elo": 1500.5018608885184,
@@ -5601,8 +5683,8 @@
         "games": 14
       },
       "jil teichmann": {
-        "elo": 1533.7819194895283,
-        "games": 28
+        "elo": 1543.5306127770407,
+        "games": 29
       },
       "elena ruxandra bertea": {
         "elo": 1483.0517882121605,
@@ -5657,8 +5739,8 @@
         "games": 2
       },
       "elizara yaneva": {
-        "elo": 1524.460255089853,
-        "games": 29
+        "elo": 1533.7573932123678,
+        "games": 30
       },
       "lucie havlickova": {
         "elo": 1525.0545755068347,
@@ -6169,8 +6251,8 @@
         "games": 19
       },
       "lizette cabrera": {
-        "elo": 1464.673394111853,
-        "games": 10
+        "elo": 1477.442421093897,
+        "games": 11
       },
       "viktoria morvayova": {
         "elo": 1457.739618852042,
@@ -6597,8 +6679,8 @@
         "games": 9
       },
       "tahlia kokkinis": {
-        "elo": 1489.6486134147465,
-        "games": 1
+        "elo": 1480.8805117836712,
+        "games": 2
       },
       "luka pavlovic": {
         "elo": 1517.1925753549408,
@@ -6665,8 +6747,8 @@
         "games": 23
       },
       "jodie burrage": {
-        "elo": 1463.4579685156352,
-        "games": 6
+        "elo": 1454.8767002544885,
+        "games": 7
       },
       "yuriko lily miyazaki": {
         "elo": 1469.8637252654523,
@@ -6869,8 +6951,8 @@
         "games": 5
       },
       "anastasiia sobolieva": {
-        "elo": 1514.2822305557281,
-        "games": 14
+        "elo": 1505.3512404849482,
+        "games": 15
       },
       "yuliana lizarazo": {
         "elo": 1470.729332381892,
@@ -7493,8 +7575,8 @@
         "games": 1
       },
       "kristina liutova": {
-        "elo": 1563.4578195847214,
-        "games": 9
+        "elo": 1550.6887926026773,
+        "games": 10
       },
       "briana szabo": {
         "elo": 1489.6861935009747,
@@ -8466,6 +8548,18 @@
       },
       "emma lene": {
         "elo": 1493.0838513494532,
+        "games": 1
+      },
+      "irina camelia begu crivoi": {
+        "elo": 1509.9052437141231,
+        "games": 1
+      },
+      "olivia gadecki": {
+        "elo": 1510.0729962836292,
+        "games": 1
+      },
+      "mia wan": {
+        "elo": 1490.7028618774852,
         "games": 1
       }
     },
@@ -15635,57 +15729,15 @@
         "p": 0.7485665257395343,
         "y": 1.0,
         "match_id": "espn:401873155"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6107892654881891,
+        "y": 1.0,
+        "match_id": "espn:401873156"
       }
     ],
     "ice-hockey:nhl": [
-      {
-        "kind": "binary",
-        "p": 0.43468258644861646,
-        "y": 1.0,
-        "match_id": "espn:401803452"
-      },
-      {
-        "kind": "binary",
-        "p": 0.2847172489811451,
-        "y": 0.0,
-        "match_id": "espn:401803453"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5176358733649628,
-        "y": 0.0,
-        "match_id": "espn:401803454"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6517052769774833,
-        "y": 1.0,
-        "match_id": "espn:401803455"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5149502149421833,
-        "y": 1.0,
-        "match_id": "espn:401803456"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6764953723342896,
-        "y": 1.0,
-        "match_id": "espn:401803457"
-      },
-      {
-        "kind": "binary",
-        "p": 0.3959129544503125,
-        "y": 0.0,
-        "match_id": "espn:401803458"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5376227017392943,
-        "y": 0.0,
-        "match_id": "espn:401803459"
-      },
       {
         "kind": "binary",
         "p": 0.3855676837716063,
@@ -21637,63 +21689,57 @@
         "p": 0.6613288564786433,
         "y": 1.0,
         "match_id": "espn:401893034"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6522774275847989,
+        "y": 1.0,
+        "match_id": "espn:401893035"
+      },
+      {
+        "kind": "binary",
+        "p": 0.1920528286699327,
+        "y": 0.0,
+        "match_id": "espn:401893036"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4857561661495411,
+        "y": 0.0,
+        "match_id": "espn:401893037"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4511029986567445,
+        "y": 0.0,
+        "match_id": "espn:401893038"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5210279591252974,
+        "y": 0.0,
+        "match_id": "espn:401893039"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4379589311830864,
+        "y": 1.0,
+        "match_id": "espn:401891812"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4299024544514461,
+        "y": 1.0,
+        "match_id": "espn:401893040"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6149488591691009,
+        "y": 0.0,
+        "match_id": "espn:401893041"
       }
     ],
     "basketball:nba": [
-      {
-        "kind": "binary",
-        "p": 0.5630772958264995,
-        "y": 0.0,
-        "match_id": "espn:401810712"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6656034528420424,
-        "y": 1.0,
-        "match_id": "espn:401810713"
-      },
-      {
-        "kind": "binary",
-        "p": 0.864909892234017,
-        "y": 1.0,
-        "match_id": "espn:401810714"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4680190297606274,
-        "y": 0.0,
-        "match_id": "espn:401810715"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6339966301102254,
-        "y": 0.0,
-        "match_id": "espn:401810716"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6834932048485691,
-        "y": 1.0,
-        "match_id": "espn:401810717"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6393052032875453,
-        "y": 1.0,
-        "match_id": "espn:401810718"
-      },
-      {
-        "kind": "binary",
-        "p": 0.44387215198504804,
-        "y": 1.0,
-        "match_id": "espn:401810719"
-      },
-      {
-        "kind": "binary",
-        "p": 0.3534650983540157,
-        "y": 0.0,
-        "match_id": "espn:401810720"
-      },
       {
         "kind": "binary",
         "p": 0.5751271838410006,
@@ -27639,6 +27685,60 @@
         "p": 0.3786688151121417,
         "y": 1.0,
         "match_id": "espn:401910225"
+      },
+      {
+        "kind": "binary",
+        "p": 0.32472358057531653,
+        "y": 0.0,
+        "match_id": "espn:401910226"
+      },
+      {
+        "kind": "binary",
+        "p": 0.8687159701485122,
+        "y": 1.0,
+        "match_id": "espn:401910227"
+      },
+      {
+        "kind": "binary",
+        "p": 0.7549379089235909,
+        "y": 1.0,
+        "match_id": "espn:401910228"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4138877062947268,
+        "y": 0.0,
+        "match_id": "espn:401910229"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5819566304897199,
+        "y": 0.0,
+        "match_id": "espn:401910230"
+      },
+      {
+        "kind": "binary",
+        "p": 0.4134825693342099,
+        "y": 0.0,
+        "match_id": "espn:401910231"
+      },
+      {
+        "kind": "binary",
+        "p": 0.18916025141541024,
+        "y": 0.0,
+        "match_id": "espn:401910232"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6717905761434837,
+        "y": 1.0,
+        "match_id": "espn:401910233"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5020913623398322,
+        "y": 1.0,
+        "match_id": "espn:401910234"
       }
     ],
     "baseball:mlb": [
@@ -33646,54 +33746,6 @@
     "tennis:wta": [
       {
         "kind": "binary",
-        "p": 0.5673264487727363,
-        "y": 0.0,
-        "match_id": "espn:tennis:wta:183774"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5738885477745443,
-        "y": 0.0,
-        "match_id": "espn:tennis:wta:184031"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6315450857431277,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:184041"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6122559557607574,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:184046"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5488040496101486,
-        "y": 0.0,
-        "match_id": "espn:tennis:wta:184082"
-      },
-      {
-        "kind": "binary",
-        "p": 0.4946372667783444,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:184045"
-      },
-      {
-        "kind": "binary",
-        "p": 0.40795259811566353,
-        "y": 0.0,
-        "match_id": "espn:tennis:wta:184091"
-      },
-      {
-        "kind": "binary",
-        "p": 0.382434467966907,
-        "y": 1.0,
-        "match_id": "espn:tennis:wta:184035"
-      },
-      {
-        "kind": "binary",
         "p": 0.3718628061981074,
         "y": 1.0,
         "match_id": "espn:tennis:wta:184090"
@@ -39643,39 +39695,57 @@
         "p": 0.5390120381326609,
         "y": 1.0,
         "match_id": "espn:tennis:wta:187618"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6282411848697588,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:188948"
+      },
+      {
+        "kind": "binary",
+        "p": 0.36154865089778926,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:188949"
+      },
+      {
+        "kind": "binary",
+        "p": 0.42906341305733753,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:188953"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5713628053986731,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:188950"
+      },
+      {
+        "kind": "binary",
+        "p": 0.44654950353899237,
+        "y": 0.0,
+        "match_id": "espn:tennis:wta:188956"
+      },
+      {
+        "kind": "binary",
+        "p": 0.46495350371503613,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:188954"
+      },
+      {
+        "kind": "binary",
+        "p": 0.6004311396959774,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:188959"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5125653356243812,
+        "y": 1.0,
+        "match_id": "espn:tennis:wta:188957"
       }
     ],
     "tennis:atp": [
-      {
-        "kind": "binary",
-        "p": 0.5711199634165403,
-        "y": 0.0,
-        "match_id": "espn:tennis:atp:182344"
-      },
-      {
-        "kind": "binary",
-        "p": 0.5756571673533547,
-        "y": 1.0,
-        "match_id": "espn:tennis:atp:181877"
-      },
-      {
-        "kind": "binary",
-        "p": 0.43982877350135857,
-        "y": 0.0,
-        "match_id": "espn:tennis:atp:182386"
-      },
-      {
-        "kind": "binary",
-        "p": 0.6779841497829618,
-        "y": 1.0,
-        "match_id": "espn:tennis:atp:182324"
-      },
-      {
-        "kind": "binary",
-        "p": 0.45445178066515046,
-        "y": 0.0,
-        "match_id": "espn:tennis:atp:181920"
-      },
       {
         "kind": "binary",
         "p": 0.5218245291185449,
@@ -45645,6 +45715,36 @@
         "p": 0.5088491652957384,
         "y": 1.0,
         "match_id": "espn:tennis:atp:187768"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5467860779280431,
+        "y": 1.0,
+        "match_id": "espn:tennis:atp:188948"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5718853443737987,
+        "y": 0.0,
+        "match_id": "espn:tennis:atp:188950"
+      },
+      {
+        "kind": "binary",
+        "p": 0.3767552547958838,
+        "y": 1.0,
+        "match_id": "espn:tennis:atp:188954"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5330562875715696,
+        "y": 1.0,
+        "match_id": "espn:tennis:atp:188959"
+      },
+      {
+        "kind": "binary",
+        "p": 0.5522993352117805,
+        "y": 1.0,
+        "match_id": "espn:tennis:atp:188957"
       }
     ],
     "cricket:t20": [
@@ -53895,6 +53995,25 @@
     ]
   },
   "processed": {
+    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": [
+      "thesportsdb:2059486",
+      "thesportsdb:2059487",
+      "thesportsdb:2059488",
+      "thesportsdb:2059489",
+      "thesportsdb:2059490",
+      "thesportsdb:2059492",
+      "thesportsdb:2059493",
+      "thesportsdb:2059491",
+      "thesportsdb:2059494",
+      "thesportsdb:2059495",
+      "thesportsdb:2059496",
+      "thesportsdb:2059497",
+      "thesportsdb:2059498",
+      "thesportsdb:2059499",
+      "thesportsdb:2059500",
+      "thesportsdb:2032053",
+      "thesportsdb:2032054"
+    ],
     "american-football:nfl": [
       "espn:401671696",
       "espn:401671807",
@@ -54790,7 +54909,8 @@
       "espn:401873152",
       "espn:401873153",
       "espn:401873154",
-      "espn:401873155"
+      "espn:401873155",
+      "espn:401873156"
     ],
     "basketball:nba": [
       "espn:401766126",
@@ -56756,7 +56876,16 @@
       "espn:401910222",
       "espn:401910223",
       "espn:401910224",
-      "espn:401910225"
+      "espn:401910225",
+      "espn:401910226",
+      "espn:401910227",
+      "espn:401910228",
+      "espn:401910229",
+      "espn:401910230",
+      "espn:401910231",
+      "espn:401910232",
+      "espn:401910233",
+      "espn:401910234"
     ],
     "ice-hockey:nhl": [
       "espn:401777460",
@@ -58963,7 +59092,15 @@
       "espn:401893031",
       "espn:401893032",
       "espn:401893033",
-      "espn:401893034"
+      "espn:401893034",
+      "espn:401893035",
+      "espn:401893036",
+      "espn:401893037",
+      "espn:401893038",
+      "espn:401893039",
+      "espn:401891812",
+      "espn:401893040",
+      "espn:401893041"
     ],
     "baseball:mlb": [
       "espn:401832869",
@@ -66591,7 +66728,19 @@
       "espn:tennis:atp:187755",
       "espn:tennis:atp:187763",
       "espn:tennis:atp:187762",
-      "espn:tennis:atp:187768"
+      "espn:tennis:atp:187768",
+      "espn:tennis:atp:188948",
+      "espn:tennis:atp:188949",
+      "espn:tennis:atp:188953",
+      "espn:tennis:atp:188952",
+      "espn:tennis:atp:188958",
+      "espn:tennis:atp:188950",
+      "espn:tennis:atp:188956",
+      "espn:tennis:atp:188954",
+      "espn:tennis:atp:188951",
+      "espn:tennis:atp:188955",
+      "espn:tennis:atp:188959",
+      "espn:tennis:atp:188957"
     ],
     "tennis:wta": [
       "espn:tennis:wta:173654",
@@ -73393,7 +73542,19 @@
       "espn:tennis:wta:187612",
       "espn:tennis:wta:187617",
       "espn:tennis:wta:187616",
-      "espn:tennis:wta:187618"
+      "espn:tennis:wta:187618",
+      "espn:tennis:wta:188948",
+      "espn:tennis:wta:188949",
+      "espn:tennis:wta:188953",
+      "espn:tennis:wta:188952",
+      "espn:tennis:wta:188958",
+      "espn:tennis:wta:188950",
+      "espn:tennis:wta:188956",
+      "espn:tennis:wta:188954",
+      "espn:tennis:wta:188951",
+      "espn:tennis:wta:188955",
+      "espn:tennis:wta:188959",
+      "espn:tennis:wta:188957"
     ],
     "cricket:test": [
       "cricsheet:1538631",
@@ -76933,16 +77094,20 @@
     ]
   },
   "draw_stats": {
+    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": {
+      "total": 17,
+      "draws": 0
+    },
     "american-football:nfl": {
-      "total": 895,
+      "total": 896,
       "draws": 8
     },
     "basketball:nba": {
-      "total": 1964,
+      "total": 1973,
       "draws": 0
     },
     "ice-hockey:nhl": {
-      "total": 2205,
+      "total": 2213,
       "draws": 0
     },
     "baseball:mlb": {
@@ -76950,11 +77115,11 @@
       "draws": 21
     },
     "tennis:atp": {
-      "total": 4706,
+      "total": 4718,
       "draws": 0
     },
     "tennis:wta": {
-      "total": 6800,
+      "total": 6812,
       "draws": 0
     },
     "cricket:test": {
@@ -76997,24 +77162,24 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "3e5d10e20a2d18db5b4a4f92b442c66b4ae3e0dd18e61183cf04d939c5aea18b",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "ad802d70753b0f2e1fb0cc94304459edc74866b6dbfb907ee39f62ef5944bbfe",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.12467346353785713,
-      "last_brier": 0.21662143461096872,
+      "last_skill": 0.12417277000761895,
+      "last_brier": 0.21674534374236443,
       "evidence_samples": 200,
-      "evidence_total_samples": 809
+      "evidence_total_samples": 810
     },
     "basketball:nba": {
       "policy_version": 2,
-      "active": false,
-      "pass_streak": 2,
+      "active": true,
+      "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "55d7516727321c7fd3bc9df7949e20009cf3ec55a77308bb699502a8792cbe46",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "3c1972e59e03358cc59c34bd9b697f37b62dccd95c819277014bff33dfe6c9a2",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.05794780215295681,
-      "last_brier": 0.23541884424197584,
+      "last_skill": 0.08026857465804238,
+      "last_brier": 0.2299098630498558,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -77023,11 +77188,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "34ddb5c98b27ba6a7bbf01cccd627f87f6c680d0c27285652e23f9451d37e55f",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "effbd77e90d09a194224922e2492987c8b5f9d60b122f41527e53e0ed3388869",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.028383108126284196,
-      "last_brier": 0.240475180738745,
+      "last_skill": 0.024955337840094405,
+      "last_brier": 0.24081165543694333,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -77049,11 +77214,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "377d3f3c7f1355d2ca2ac355001a008e74cbe42ff7a4ffe1c0450d93a218f21e",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "7bf7ebd469ea454e4d3578cab9e0541dae2c9969d58ba3d379df522d43bd383e",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.03327766101837881,
-      "last_brier": 0.23759618286320847,
+      "last_skill": 0.026876143566047617,
+      "last_brier": 0.2385126572119612,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -77062,11 +77227,11 @@
       "active": true,
       "pass_streak": 0,
       "fail_streak": 0,
-      "last_evidence_fingerprint": "05e8e68b5bcd9b86482aaffcd191e630523fe60229e2abc48a5a6f367eda145e",
-      "evidence_changed": false,
+      "last_evidence_fingerprint": "9a203c46d70327db07b8337a5b413cee506653af1107cad4019542c30f24e7e4",
+      "evidence_changed": true,
       "migration_baseline": false,
-      "last_skill": 0.03412035669775615,
-      "last_brier": 0.23951400454787436,
+      "last_skill": 0.026305205973261248,
+      "last_brier": 0.23991839724818792,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
     },
@@ -77121,6 +77286,19 @@
       "last_brier": 0.22698313983836887,
       "evidence_samples": 200,
       "evidence_total_samples": 1000
+    },
+    "aussie-rules:aussie-rules-20a4582f-59be-49a2-a992-74ae1687e25f-6a106945-5f2d-4eba-a195-5cbc45fbac31": {
+      "policy_version": 2,
+      "active": false,
+      "pass_streak": 0,
+      "fail_streak": 0,
+      "last_evidence_fingerprint": null,
+      "evidence_changed": false,
+      "migration_baseline": true,
+      "last_skill": null,
+      "last_brier": null,
+      "evidence_samples": 0,
+      "evidence_total_samples": 0
     }
   }
 }
